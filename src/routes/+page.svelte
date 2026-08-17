@@ -1935,9 +1935,7 @@
 		background: var(--cover-color);
 		transform: translateZ(2px);
 		overflow: hidden;
-		box-shadow:
-			inset 0 0 0 1px rgba(255, 255, 255, 0.12),
-			2px 0 5px rgba(0, 0, 0, 0.22);
+		box-shadow: 2px 0 5px rgba(0, 0, 0, 0.22);
 	}
 
 	.story-cover-image {
@@ -2627,7 +2625,6 @@
 	.book-card:focus-visible .book-cover-front {
 		box-shadow:
 			0 0 0 4px rgba(247, 173, 69, 0.28),
-			inset 0 0 0 1px rgba(255, 255, 255, 0.16),
 			0 0.75rem 1.2rem rgba(72, 49, 28, 0.14),
 			2px 0 5px rgba(0, 0, 0, 0.18);
 	}
@@ -2646,7 +2643,6 @@
 		background-color: var(--book-color);
 		transform: translateZ(3px);
 		box-shadow:
-			inset 0 0 0 1px rgba(255, 255, 255, 0.16),
 			0 0.75rem 1.2rem rgba(72, 49, 28, 0.14),
 			2px 0 5px rgba(0, 0, 0, 0.18);
 	}
