@@ -9,6 +9,8 @@ pnpm dev
 pnpm build
 pnpm preview
 pnpm content:generate
+pnpm images:optimize
+pnpm images:test
 ```
 
 ## Content Model
@@ -28,6 +30,8 @@ The app generates:
 - bookshelf metadata derived from the content tree
 
 ## Deployment
+
+Builds automatically create responsive WebP images and bookshelf thumbnails while preserving original artwork. See [MEDIA.md](MEDIA.md) for compression details and optional R2 delivery.
 
 The site now builds as a fully static output with `@sveltejs/adapter-static`.
 

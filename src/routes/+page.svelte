@@ -627,7 +627,7 @@
 	}
 
 	function getCoverImageProps(book) {
-		return COVER_IMAGE_VARIANTS[book.coverImage] ?? null;
+		return book.coverImageProps ?? COVER_IMAGE_VARIANTS[book.coverImage] ?? null;
 	}
 
 	function getDisplayTilt(book) {

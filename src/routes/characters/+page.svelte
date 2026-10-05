@@ -1,5 +1,6 @@
 <script>
 	import { characterCast, generationWorkflow, styleLanes } from '$lib/character-lab.js';
+	import { optimizedImages } from '$lib/generated/image-variants.js';
 
 	let selectedCharacterId = $state(characterCast[0].id);
 	let selectedOptionId = $state(characterCast[0].options?.[0]?.id ?? null);
@@ -147,7 +148,7 @@
 									}`}
 								>
 									<img
-										src={character.render}
+										{...optimizedImages[character.render] ?? { src: character.render }}
 										alt={character.name}
 										class="h-full w-full object-contain p-1.5"
 									/>
@@ -207,7 +208,7 @@
 								class="mt-8 flex min-h-[33rem] items-center justify-center rounded-[2rem] border border-stone-200 bg-[linear-gradient(180deg,_rgba(255,252,246,0.95)_0%,_rgba(244,235,218,0.92)_100%)] p-6 shadow-[inset_0_1px_0_rgba(255,255,255,0.8)]"
 							>
 								<img
-									src={selectedPreview.src}
+									{...optimizedImages[selectedPreview.src] ?? { src: selectedPreview.src }}
 									alt={`${selectedCharacter.name} isolated character render`}
 									class="max-h-[32rem] w-full object-contain"
 								/>
@@ -237,7 +238,7 @@
 													}`}
 												>
 													<img
-														src={option.src}
+														{...optimizedImages[option.src] ?? { src: option.src }}
 														alt={option.name}
 														class="max-h-full w-full object-contain p-2"
 													/>
@@ -344,7 +345,7 @@
 								<figure class="overflow-hidden rounded-[1.5rem] bg-stone-100">
 									<div class="aspect-[4/3] overflow-hidden">
 										<img
-											src={reference.src}
+											{...optimizedImages[reference.src] ?? { src: reference.src }}
 											alt={`${selectedCharacter.name} reference from ${reference.label}`}
 											class="h-full w-full object-cover"
 										/>
@@ -384,7 +385,7 @@
 									class="flex aspect-[4/5] items-center justify-center rounded-[1.3rem] border border-stone-200 bg-white/55 p-4"
 								>
 									<img
-										src={character.render}
+										{...optimizedImages[character.render] ?? { src: character.render }}
 										alt={character.name}
 										class="max-h-full w-full object-contain"
 									/>
