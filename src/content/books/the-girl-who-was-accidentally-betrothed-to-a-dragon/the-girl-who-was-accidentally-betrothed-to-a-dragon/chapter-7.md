@@ -56,11 +56,13 @@ Wren took it and opened it. Inside, nestled in velvet, was a beetle. Not a mount
 
 "Defended it last week. Passed with distinction." His dragon smile was surprisingly warm. "Professor Emberheart said it was the most interesting defense she'd witnessed in two centuries. Apparently, having to postpone due to an accidental betrothal made for an excellent opening anecdote."
 
-Ms. Parchment stepped forward, clearing her throat. "If I might interrupt the sentimentality, I have paperwork to finalize." She produced a form from her folder. "This is the official Certificate of Betrothal Dissolution, confirming that Lady Wren Fitzgerald is no longer legally betrothed to anyone—dragon, prince, or otherwise. I need a signature here, here, and initials here."
+Ms. Parchment held out a pen. Wren signed her own name on the last line of the last page.
 
-Wren signed. It felt, somehow, momentous—the end of a chapter that should never have been written in the first place.
+“From now on,” the clerk said, “we’re asking for three forms of identification and the consent of the people concerned.”
 
-"Additionally," Ms. Parchment continued, "I'm pleased to inform you that the Royal Betrothal Office is implementing new policies as a result of this case. All future betrothals will require species verification, full legal name documentation, and at least THREE forms of identification." She looked almost satisfied. "It's the most significant reform in two hundred years."
+“In which order?”
+
+Ms. Parchment paused. “You know, I shall make a note of that.”
 
 "You must be thrilled," Wren said.
 

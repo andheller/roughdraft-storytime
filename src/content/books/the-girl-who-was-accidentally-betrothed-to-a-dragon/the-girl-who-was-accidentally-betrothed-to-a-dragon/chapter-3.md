@@ -83,8 +83,6 @@ Sir Galahad's brow furrowed beneath his visor. "A bureaucrat?"
 
 “Filing mistake,” Wren corrected.
 
-"Essentially."
-
 Sir Galahad removed his helmet, revealing a face that was younger than Wren had expected—freckled and earnest and currently working through some complicated emotions. "This is... this is not at all what I was trained for."
 
 "What WERE you trained for?" Cornelius asked, with what might have been genuine curiosity.

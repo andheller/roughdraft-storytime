@@ -156,15 +156,7 @@ They stayed on the balcony a little longer, watching the stars. Then, together, 
 
 ---
 
-I told you at the beginning of this story that I wasn't there when any of this happened. That I pieced it together from incomplete sources, contradictory accounts, and one very smudged letter.
-
-This is all still true.
-
-But I've done my best to tell the story as it happened—or at least, as it might have happened. The essential facts are accurate: there was a war, it was based on a misunderstanding, and two young people who should have been enemies chose to be friends instead.
-
-The details? Well. You've read what I have. You can decide for yourself what you believe.
-
-What I can tell you with certainty is this:
+I still have the smudged letter. I also have four things I can prove.
 
 The war did end, eventually. The peace treaty was signed three years after the Harvest Festival revelation. Both kingdoms prospered. The border bridge was fully repaired and became a popular meeting place for travelers from both lands.
 
@@ -174,28 +166,8 @@ Edmund and Rosalind did write their book. It was controversial, praised by refor
 
 Gerald lived to the remarkable age of seventeen, which is very old for a pigeon. He was given a state funeral. Both kingdoms sent representatives.
 
-And somewhere, in a quiet corner of history, the lesson remained:
+In the school copy of their book, underneath the question *Why are we fighting?*, somebody has written in pencil, *Have you asked the other side?*
 
-Wars are easier to start than to end. But sometimes, all it takes to change everything is a single question, asked by someone brave enough to listen for the answer.
+I recognize the handwriting. It’s mine.
 
-Why are we fighting?
-
-It's worth asking.
-
-It's always worth asking.
-
-THE END
-
----
-
-*Note from the Somewhat Reliable Narrator:*
-
-*If you've made it this far, thank you for trusting me with this story. I've done my best, but I'm sure I got some things wrong. History is like that—full of gaps and guesses and well-intentioned mistakes.*
-
-*If you ever find better sources than the ones I used, I hope you'll write your own version. The truth, after all, belongs to everyone who looks for it.*
-
-*And if a confused pigeon ever delivers a message to your window by mistake...*
-
-*Consider answering.*
-
-*You never know where it might lead.*
+And if a confused pigeon ever delivers a message to your window by mistake, consider answering.

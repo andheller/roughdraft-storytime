@@ -116,37 +116,17 @@ Wren looked at the signature, feeling an unexpected mix of relief and something 
 
 They looked at each other, and something passed between them—not romance, exactly, but recognition. The look of one dedicated oddball seeing another.
 
-"Your dragon is very patient," the prince observed, glancing at Cornelius (who had fallen asleep on a patch of warm stones near the greenhouse heater).
+Behind them, Cornelius snored. Sir Galahad was quietly moving flowerpots out of range of his tail.
 
-"He's not MY dragon. We're just... traveling together."
+“We should go,” Wren said, slipping the paper into her specimen bag.
 
-"Still. It's not every day you see a dragon napping in a greenhouse."
+The prince walked them to the door. “Well, Cornelius,” he said to the dragon, “I suppose this means we can stop getting each other’s post.”
 
-Sir Galahad, who had been very quiet throughout this exchange, cleared his throat. "If I might ask, Your Highness—do you know anything about the process for dissolving knight certifications? Hypothetically?"
+The dragon opened one eye. “Are you the reason I keep getting invited to christen ships?”
 
-The prince raised an eyebrow. "Tired of the knight business?"
+“Possibly. Do you want your journal of mineralogy back?”
 
-"Exhausted."
-
-"There's a form for that. Form 445-K, I think. My cousin tried to resign from the Royal Guard once." He paused. "He wasn't successful, but that was because he filled out the wrong form. The bureaucracy can be navigated, if you know how."
-
-"We have a consultant," Wren said. "Ms. Parchment."
-
-"Oh, if you have Ms. Parchment, you're in good hands. She's legendary. They say she once found a loophole that dissolved an entire county. The county didn't technically exist anymore, so no one could be taxed for living there." The prince shrugged. "The county is still there, of course. People still live there. They just don't have to pay taxes."
-
-"That seems... problematic."
-
-"That's bureaucracy for you. The forms create their own reality."
-
-Wren tucked the signed document carefully into her specimen bag. "We should go. Get this back to Ms. Parchment before anything else goes wrong."
-
-"Wise." The prince walked them to the door. "It was genuinely nice to meet you, Lady Wren. And you, Sir Galahad. And..." He glanced at the still-sleeping dragon. "Dr. Cornelius, I presume?"
-
-Cornelius opened one eye. "You know, you could have mentioned earlier that there was another Cornelius of Ashenmount. Would have saved everyone a lot of trouble."
-
-"We dragons don't interact much with the human nobility. And my parents don't exactly advertise our name—too many people asking if we're related to the dragons." The prince smiled. "We're not, for the record. Just unlucky with geography."
-
-"Noted." Cornelius stretched, standing and shaking off his nap. "Ready to go?"
+“Very much.” Cornelius rose and stretched. “Ready to go?”
 
 "Ready." Wren paused at the door. "I'll write to you. About the volcanic beetles."
 

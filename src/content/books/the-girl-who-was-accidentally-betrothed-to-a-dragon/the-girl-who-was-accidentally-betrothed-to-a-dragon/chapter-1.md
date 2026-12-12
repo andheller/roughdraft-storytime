@@ -11,7 +11,7 @@
 
 The year that Lady Wren Fitzgerald turned seventeen, she was the fourteenth most eligible young woman in the kingdom of Briarwell. This was a significant improvement from the previous year, when she had ranked twenty-third, largely due to her unfortunate habit of correcting adults about beetles.
 
-"That's not a ladybug," she had told the Duchess of Pemberton at last year's Spring Ball. "That's a *Harmonia axyridis*, the Asian lady beetle. You can tell by the M-shaped marking on the pronotum. Ladybugs have spots that are more—"
+"That’s no ordinary ladybug," she had told the Duchess of Pemberton at last year's Spring Ball. "That's a *Harmonia axyridis*, the Asian lady beetle. You can tell by the M-shaped marking on the pronotum. And look at the way its spots—"
 
 The Duchess had walked away somewhere around "pronotum."
 
@@ -23,19 +23,11 @@ But by seventeen, Wren had learned (mostly) to keep her beetle observations to h
 
 The trouble began, as troubles often do, with an administrative error.
 
-To understand what happened, you must first understand the Royal Betrothal Office, which has existed in Briarwell for four hundred and twenty-seven years and has, in that time, accumulated a reputation for legendary incompetence. The Office occupies the third floor of the Palace's east wing, where seventeen clerks work very slowly on matters of tremendous importance.
+In 1847 a clerk named Marmaduke Pennywhistle accidentally betrothed a countess to a hat. After seven years in court she won custody of it on alternate weekends.
 
-The most famous error in the Office's history occurred in 1847, when a clerk named Marmaduke Pennywhistle accidentally betrothed a countess to a particularly nice hat. (The hat was the property of Viscount Alderton, who was quite attached to it, and the resulting legal battle lasted seven years. The countess eventually won custody of the hat on alternate weekends.) Other notable errors include the Great Misfiling of 1862, in which forty-three betrothals were recorded using invisible ink (they had run out of the regular kind), and the unfortunate incident of 1901, when a clerk's pet ferret ate an entire drawer of pending applications.
+On the day Wren was born, her parents sent a perfectly ordinary form to the Royal Betrothal Office, registering their daughter for a possible future match. It landed on the desk of Marmaduke’s great-great-grandson, also called Marmaduke Pennywhistle.
 
-But none of these errors quite compared to what Marmaduke Pennywhistle's great-great-grandson, also named Marmaduke Pennywhistle (the family lacked imagination), did on the day of Wren's birth.
-
-Wren's parents had, like all noble families, submitted a Preliminary Betrothal Interest Form within hours of her birth. This was standard practice. The form was simple: it stated that Lord and Lady Fitzgerald wished to register their daughter for future betrothal consideration, and it requested a match with any suitable party of noble standing, good character, and reasonable proximity.
-
-The elder Marmaduke Pennywhistle had processed thousands of such forms without incident. The younger Marmaduke, however, had recently taken up a hobby.
-
-The hobby was exotic fauna.
-
-On the particular day when Wren's form arrived, young Marmaduke was reading a fascinating treatise on the social habits of dragons. Dragons, he had learned, were not the fire-breathing terrors of legend, but rather scholarly creatures who lived in the Ashenmount Mountains and spent most of their time arguing about geology. They had their own universities, their own tenure committees, and their own rather complicated marriage customs.
+Young Marmaduke was reading a fascinating treatise on the social habits of dragons. Dragons, he had learned, were not the fire-breathing terrors of legend, but rather scholarly creatures who lived in the Ashenmount Mountains and spent most of their time arguing about geology. They had their own universities, their own tenure committees, and their own rather complicated marriage customs.
 
 "How interesting," Marmaduke had muttered, turning a page with one hand while reaching for the next form in his pile with the other.
 
@@ -43,7 +35,7 @@ He had stamped the form without looking.
 
 He had filed it without reading.
 
-And he had, in doing so, betrothed the newborn Lady Wren Fitzgerald to "Cornelius, of the Ashenmount Estate"—a dragon who was, at that very moment, defending his dissertation on volcanic mineral deposits to a panel of extremely critical elder dragons.
+And he had, in doing so, betrothed the newborn Lady Wren Fitzgerald to "Cornelius, of the Ashenmount Estate"—a dragon who was, at that very moment, collecting the first samples for a study of volcanic mineral deposits.
 
 Cornelius had not been consulted about this arrangement.
 
@@ -99,35 +91,15 @@ Another silence, this one even longer than the first.
 
 "I'll send for the lawyers," Lord Fitzgerald said quietly, and left the room.
 
-The lawyers arrived at noon. There were three of them, all wearing identical expressions of barely suppressed horror.
+Three lawyers arrived at noon. The first called the engagement unprecedented. The second called it irregular. The youngest, who had actually read the law, called it binding.
 
-"It's... unprecedented," said the first lawyer.
+“The Act doesn’t specify species,” she said.
 
-"It's quite irregular," said the second lawyer.
+“Who can undo it?” asked Wren.
 
-"It's completely valid," said the third lawyer, who was the most junior and therefore the most honest. "According to the Betrothal Registry Act of 1723, any agreement filed and stamped by an authorized clerk of the Royal Betrothal Office is legally binding upon both parties, their heirs, and their estates, in perpetuity."
+“Ms. Parchment, the Senior Clerk. She’s visiting her sister in the Outer Isles for three weeks.”
 
-"But one of the parties is a DRAGON," Lady Fitzgerald said.
-
-"The Act does not specify species," the third lawyer said, flipping through a very old book. "It merely requires that both parties be 'of sound mind and reasonable estate.' Dragons, as it happens, are quite wealthy. Something about sitting on hoards of gold. And the Ashenmount dragons are known to be particularly sound of mind—one of them won the Briarwell Prize for Mathematics last year."
-
-"Surely there must be some way to dissolve this arrangement," Lord Fitzgerald said.
-
-The lawyers exchanged looks.
-
-"There is... one possibility," the first lawyer admitted. "But it would require the approval of the Office's Senior Clerk. A woman named Ms. Parchment."
-
-"Then let's contact her immediately!"
-
-"She's on holiday. She takes her annual leave very seriously. She won't be back for three weeks."
-
-"THREE WEEKS?"
-
-"She's visiting her sister in the Outer Isles. There's no way to reach her."
-
-Wren, who had been silent through most of this, stood up. "Excuse me."
-
-Everyone turned to look at her.
+Wren stood up.
 
 "While you're all panicking," she said, "has anyone thought to ask the dragon how he feels about this?"
 
@@ -153,8 +125,4 @@ He closed his mouth.
 
 "I'll take one guard," Wren said. "And my specimen bag. If I'm going to the Ashenmount Mountains, I might as well collect some volcanic beetles."
 
-And that, as they say, is how the adventure began—with a clerical error, a missed checkbox, and a seventeen-year-old girl who was considerably more practical than anyone gave her credit for.
-
-The dragon, as it turned out, was about to have a very bad day.
-
-But then again, so was Wren.
+She packed the specimen jars first.

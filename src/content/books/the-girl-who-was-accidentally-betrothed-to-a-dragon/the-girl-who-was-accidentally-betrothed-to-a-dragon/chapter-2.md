@@ -148,27 +148,9 @@ Cornelius put his head in his claws. "My dissertation."
 
 Cornelius looked up at her. For a moment, they just stared at each other—a seventeen-year-old girl who would rather be studying insects, and a four-hundred-year-old dragon who would rather be studying rocks.
 
-"This is absurd," Cornelius said.
+“Ms. Parchment can undo it,” Wren said. “But she’s on holiday.”
 
-"Yes," Wren agreed.
-
-"We need to fix it."
-
-"Obviously."
-
-"There must be a way to dissolve the agreement."
-
-"There is. We need to find someone named Ms. Parchment at the Royal Betrothal Office. She's the only one with the authority to approve a dissolution."
-
-Cornelius brightened slightly. "That doesn't sound too difficult."
-
-"She's on vacation for three weeks."
-
-Cornelius deflated.
-
-"But," Wren continued, "I'm not inclined to wait that long. Are you?"
-
-"Certainly not."
+“Where?”
 
 "Then we find her. She's visiting her sister in the Outer Isles. How hard can it be?"
 
