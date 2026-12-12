@@ -21,7 +21,7 @@ Mayor Buttersworth stood at the edge of the field with mud on his shoes and desp
 "Citizens, we have a transportation emergency."
 
 Mrs. Hedgehog checked her clipboard.
-"Three carts broken. One wheel lost. Two donkeys refusing further service. Forty-seven pumpkins still waiting."
+"Three carts broken. One wheel lost. Two donkeys refusing further service. Forty-seven pumpkins still waiting. The pie judges arrive at noon tomorrow. They’ve already packed their forks."
 
 Papa Nutwobble looked over the patch and whistled.
 "That is a lot of soup potential."
@@ -86,10 +86,7 @@ Papa straightened. "I am ready for rope math."
 
 Grandma adjusted her shawl. "I am ready for disaster prevention."
 
-That afternoon they hauled timbers to the top of the hill.
-They drove posts into the ground.
-They stretched a cable from the pumpkin patch down toward the market square.
-Nutty hung a wooden carrier from the line and painted a neat sign on its side:
+That afternoon a wooden cradle appeared above the vines. Nutty painted a name on its side.
 
 **THE GOURD GLIDER**
 

@@ -170,7 +170,9 @@
 					{:else}
 						<div class="max-w-2xl rounded border border-stone-200 p-5 dark:border-white/10">
 							<p class="mb-3 text-sm font-medium text-stone-500 dark:text-stone-400">
-								Chapter audio
+								Chapter audio {story.audio.chapters.length < story.chapters.length
+									? '· Selected chapters'
+									: ''}
 							</p>
 							<div class="space-y-3">
 								{#each story.audio.chapters as audioChapter (audioChapter.id)}
@@ -190,6 +192,17 @@
 				</div>
 			{/if}
 
+			{#if story.guide}
+				<section class="my-6 rounded-xl border border-stone-300 p-5 dark:border-stone-700">
+					<h2 class="font-bold">{story.guide.when}</h2>
+					<details class="mt-2">
+						<summary class="cursor-pointer">The short version · Three things to remember</summary>
+						<ol class="mt-3 list-decimal space-y-1 pl-6">
+							{#each story.guide.facts as fact (fact)}<li>{fact}</li>{/each}
+						</ol>
+					</details>
+				</section>
+			{/if}
 			<!-- Table of Contents -->
 			<div class="no-lift story-contents">
 				<p class="mb-4 text-sm font-medium text-stone-500 dark:text-stone-400">Contents</p>
@@ -278,6 +291,19 @@
 			{/each}
 		</main>
 
+		{#if story.guide}
+			<section class="my-8 space-y-3 rounded-xl border border-stone-300 p-6 dark:border-stone-700">
+				<h2 class="text-xl font-bold">What’s still uncertain?</h2>
+				<p>{story.guide.uncertainty}</p>
+				<h2 class="text-xl font-bold">Talk it over</h2>
+				<p>{story.guide.question}</p>
+				<h2 class="text-xl font-bold">Sources and further reading</h2>
+				<ul class="list-disc pl-5">
+					{#each Object.entries(story.guide.sources) as [label, url] (label)}
+						<li><a href={url} class="underline">{label}</a></li>{/each}
+				</ul>
+			</section>
+		{/if}
 		<!-- Story End -->
 		<div class="not-prose story-end mt-20 py-12 text-center">
 			<div class="mb-6 text-4xl font-semibold tracking-tight text-stone-900 dark:text-stone-100">

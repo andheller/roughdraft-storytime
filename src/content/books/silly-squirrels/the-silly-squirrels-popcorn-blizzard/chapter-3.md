@@ -7,6 +7,10 @@ It piled on benches.
 It drifted through the lantern light in buttery little clouds.
 A heap landed on the projector and made the movie screen flicker with accidental shadows of dancing kernels.
 
+“Look!” Pip cried. “That one’s a rabbit!”
+
+He held up two paws. A wolf appeared on the screen. The popcorn rabbit hopped right over its nose.
+
 Children squealed and chased the flying pieces.
 The grown-ups stopped smiling when the second wave hit.
 

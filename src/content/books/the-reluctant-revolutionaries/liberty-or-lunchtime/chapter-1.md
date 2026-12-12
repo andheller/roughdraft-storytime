@@ -1,10 +1,8 @@
 # Chapter 1: I Was Just Hiding in That Boat
 
-My name is Theodore Finch, but everyone calls me Theo, and I need to tell you about the worst Christmas of my entire life.
+I’m Theo Finch, I’m nine, and I would like to send my parents a bill for the worst Christmas of my life. They sent me from Philadelphia to help Uncle Harold, a cook with General Washington’s army.
 
-I'm nine years old. I live in Philadelphia with my mom and dad. I was SUPPOSED to be home eating apple pie and opening presents. Instead, I'm stuck with the Continental Army because my mother thought it would be "educational" to spend a few months with my Uncle Harold, who is a cook for General Washington's troops.
-
-"You'll learn responsibility," she had said, kissing my forehead.
+"You'll learn responsibility," my mother had said, kissing my forehead.
 
 "You'll see history up close," my father had added.
 
@@ -17,10 +15,6 @@ You know what I wanted for Christmas? PIE. Specifically, my mom's apple pie, wit
 You know what I got instead?
 
 The Delaware River. At night. In a boat I did not mean to be in.
-
-Let me explain.
-
----
 
 It started that morning. Uncle Harold shook me awake while it was still dark.
 

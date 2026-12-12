@@ -2,11 +2,9 @@
 
 One year later, the kingdoms of Westmarch and Easthollow were still not at peace.
 
-This might seem like a disappointing ending. You've followed Rosalind and Edmund through their investigation, their discovery, their dramatic revelation. You've watched two monarchs apologize for a pudding on an ancient bridge. Surely, you might think, that should have fixed everything.
+There were soldiers to bring home, borders to redraw and neighbors who had never spoken except to shout across a river. An apology for a pudding was a start.
 
-But wars don't end that easily. Even ridiculous wars. Even wars that everyone agrees should never have started. There are soldiers to bring home, borders to redraw, trade routes to reestablish. There are old resentments that can't be erased by a single speech, and new grievances that arise when people who have been enemies for generations suddenly have to learn how to be neighbors.
-
-The truce held. That much I can tell you with certainty. In the year following the revelation, there were no battles, no skirmishes, no midnight raids. The armies returned to their barracks. The border guards stood down. The warning signs on the old stone bridge were replaced with ones that simply said: BRIDGE UNDER REPAIR.
+The truce held. In the year following the revelation, there were no battles, no skirmishes, no midnight raids. The armies returned to their barracks. The border guards stood down. The warning signs on the old stone bridge were replaced with ones that simply said: BRIDGE UNDER REPAIR.
 
 (The bridge was, in fact, being repaired. It had been neglected for three centuries, and it turned out that vines, while picturesque, were not great for structural integrity.)
 

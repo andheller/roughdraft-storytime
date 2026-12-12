@@ -27,7 +27,9 @@ Tony vanished behind the foam.
 "VERY CLEAN AND SOMEWHAT SURPRISING!" Tony shouted back.
 
 The cart rolled out the other end sparkling like a wet birthday present.
-The crowd cheered.
+The crowd cheered. Tony read the gold letters on the side.
+
+“Dr. Badger, Gentle Dentistry. Oh dear.”
 
 Next came Mrs. Hedgehog's garden cart.
 Then Papa's wheelbarrow.

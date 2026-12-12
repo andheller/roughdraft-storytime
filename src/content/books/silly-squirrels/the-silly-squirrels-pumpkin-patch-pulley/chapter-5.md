@@ -28,10 +28,10 @@ Nutty sipped his cider.
 That was annoyingly wise.
 Which meant it was probably true.
 
-Across the square, the harvest fair began.
+The next morning, the harvest fair began.
 Lanterns glowed over the stalls.
 Mrs. Pigeon sold pumpkin rolls dusted with sugar.
-Tony the Delivery Fox, now fully recovered from vegetable anxiety, helped judge the pie contest.
+Tony the Delivery Fox, now fully recovered from vegetable anxiety, set out chairs for the pie judges.
 Mayor Buttersworth gave a speech praising community spirit, careful teamwork, and what he called controlled pumpkin descent.
 
 The crowd applauded.
@@ -45,7 +45,7 @@ He had wanted a sleek flying harvest line.
 Instead he had ended up with a slower system, some emergency hay engineering, and a much stronger respect for large round vegetables.
 That was still a useful day.
 
-Before sunset fully faded, he walked back to the loading post and nailed up a new sign beneath the original one.
+Before the clock struck noon, he walked back to the loading post and nailed up a new sign beneath the original one.
 It read:
 
 **ONE PUMPKIN AT A TIME**
@@ -66,10 +66,10 @@ Then he said, "Maybe baskets of apples. Maybe sacks of flour. Definitely not wat
 Grandma smiled.
 "Progress."
 
-The harvest fair carried on into the night.
-Music drifted from the square.
-Lanterns swayed in the branches.
-The pumpkins stayed firmly on the ground where they belonged.
-And in Nutville, that counted as a very good ending.
+At noon the judges arrived with their forks. Mrs. Hedgehog put the first pie on the table at one minute past.
 
-Especially for the pumpkins.
+“Late,” she said sadly.
+
+One judge checked his watch. “You’re right. We’ve missed a whole minute of eating.”
+
+He made it up in two bites.

@@ -1,8 +1,6 @@
 # The Confrontation
 
-The meeting at the border bridge was, by all accounts, extremely awkward.
-
-I have three eyewitness descriptions of this event, and they agree on almost nothing except this: everyone stood in uncomfortable silence for far too long before anyone spoke.
+On the border bridge two families stood waiting for somebody else to speak.
 
 On the Westmarch side: King Harold the Adequate, Prince Edmund, and a small group of anxious advisors who kept checking to make sure this wasn't an elaborate trap.
 

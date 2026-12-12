@@ -1,0 +1,31 @@
+{
+	"id": "dust-calloway-and-the-canyon-of-bones",
+	"title": "Dust Calloway and the Canyon of Bones",
+	"description": "A town disappears from the map every time the wind blows. Dust has until sundown to get it back, and Bishop has strong opinions about the way home.",
+	"ageRange": "8-12",
+	"author": "Roughdraft Stories",
+	"genre": "Adventure",
+	"tags": [
+		"mystery",
+		"desert",
+		"maps",
+		"western"
+	],
+	"chapters": [
+		{
+			"id": 1,
+			"title": "The Town That Went Missing",
+			"file": "chapter-1.md"
+		},
+		{
+			"id": 2,
+			"title": "A Map of the Wind",
+			"file": "chapter-2.md"
+		},
+		{
+			"id": 3,
+			"title": "The Last Door",
+			"file": "chapter-3.md"
+		}
+	]
+}

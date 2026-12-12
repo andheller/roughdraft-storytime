@@ -16,15 +16,7 @@ Uncle Harold gave me a look that said he loved me but did not entirely believe m
 
 ---
 
-I should explain why I was running errands for the army instead of just helping Uncle Harold cook. After Valley Forge, people had started to know who I was. Not as a hero -- I hadn't done anything heroic since screaming about a wagon at Trenton, which honestly anyone would have done. But as a reliable kid who knew the camp and could carry messages.
-
-"Theo Finch? Harold's nephew? Sure, send him."
-
-I'd become what they called a "camp follower" -- one of the thousands of women, children, and civilians who traveled with the army, doing everything from laundry to nursing to cooking to running messages. It wasn't glamorous. But it was useful, and being useful felt better than hiding in tents.
-
-Besides, James was back with his company, and I didn't have anyone to talk to during drill practice. Von Steuben had taken Azor back. I needed something to do.
-
-So: letters. Messages. Errands. I was a revolutionary mail service. A very short one.
+Back at Valley Forge I’d joined the camp followers, the civilians who cooked, washed clothes and cared for the sick. Now I was a revolutionary mail service. A very short one.
 
 ---
 

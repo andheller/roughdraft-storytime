@@ -24,7 +24,9 @@ They both looked at Nutty.
 Nutty opened his notebook. "This town needs a wash."
 
 By lunchtime, everybody in Nutville was complaining.
-Tony the Delivery Fox said his mailbag had become "half letters, half soup."
+Tony the Delivery Fox pushed two identical brown wagons into the yard.
+
+“One of these is mine. The other belongs to the traveling dentist. I’m due at the nursery school tomorrow with a delivery of storybooks. Imagine their little faces if I turn up with the wrong wagon.”
 Mrs. Hedgehog said mud had climbed three inches up her garden cart and was "showing no sign of manners."
 Mayor Buttersworth claimed he had lost a whole wheel somewhere between the fountain and the town hall.
 

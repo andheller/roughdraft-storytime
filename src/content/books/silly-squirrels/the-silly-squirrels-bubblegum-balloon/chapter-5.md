@@ -17,7 +17,6 @@ Papa opened the emergency cracker shelf, which had somehow survived intact. "And
 
 That evening, as the sun set behind the festival meadow, the Pink Puffer stood anchored beside the kite line. No longer flying. No longer drifting. Just glowing softly in the last light while the whole town admired it.
 
-It had not gone exactly where Nutty wanted.
-But it had gone somewhere memorable.
+Tony arrived with a message from the orchard.
 
-In Nutville, that counted as a very respectable first flight.
+*Sky pink. Forty-six chicks delighted. Forty-seventh slept through everything. Could you do it again tomorrow?*

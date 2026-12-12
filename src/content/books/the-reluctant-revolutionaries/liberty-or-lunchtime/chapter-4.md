@@ -4,7 +4,7 @@ October 1781. Yorktown, Virginia.
 
 I am fourteen years old, and the war is almost over.
 
-I know that sounds strange coming from me -- the kid who spent four years saying "I just want to go home." But here's what they don't tell you about war: it changes you so slowly that you don't notice it happening. One day you're a nine-year-old hiding in a boat, and then you blink, and you're fourteen, and you can read a military map, and you know how to dress a wound, and you haven't had pie in so long you're starting to forget what cinnamon tastes like.
+I know that sounds strange coming from me -- the kid who spent nearly five years saying "I just want to go home." But here's what they don't tell you about war: it changes you so slowly that you don't notice it happening. One day you're a nine-year-old hiding in a boat, and then you blink, and you're fourteen, and you can read a military map, and you know how to dress a wound, and you haven't had pie in so long you're starting to forget what cinnamon tastes like.
 
 I'm exaggerating about the cinnamon. You never forget cinnamon. But I wanted to be dramatic.
 

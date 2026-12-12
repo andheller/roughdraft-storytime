@@ -2,39 +2,11 @@
 
 The Outer Isles were, as Cornelius had warned, poorly mapped. This was putting it generously. The map they had obtained from a fisherman on the coast contained approximately four islands, a sea serpent (labeled "Here Be Stanley"), and the encouraging note "Probably More Islands Around Here Somewhere."
 
-"This is useless," Sir Galahad said, peering at it.
-
-"It's not useless. It's... interpretive." Wren turned the map sideways. "I think this squiggle might be Ms. Parchment's sister's island. Or possibly a coffee stain."
-
-They were standing on the deck of a ferry that serviced the outer islands, or at least the ones that the ferry captain remembered existed. The captain herself was a weathered woman named Captain Marlowe who had been sailing these waters for forty years and still managed to get lost on a weekly basis.
-
-"You want the Parchment cottage?" Captain Marlowe had said when they boarded. "Oh, that's on Gull Island. Or was it Tern Island? Something with birds. Lots of bird islands out there. Very popular with birds, the Outer Isles."
-
-"Do you know which bird, specifically?" Wren had asked.
-
-"Definitely a seabird. Probably."
-
-This was the level of precision they were working with.
+On the ferry to the Outer Isles, Captain Marlowe turned the map sideways. “Parchment cottage? Gull Island. Or Tern. I’ll know it by the birds.”
 
 Cornelius was not on the ferry. He was flying alongside it, keeping a respectful distance so as not to alarm the other passengers (of which there were three: an old man who was asleep, a woman with a basket of fish, and a goat, which was technically cargo but had refused to go below deck).
 
-"Tell me more about Ms. Parchment," Sir Galahad said, still studying the map as if it might suddenly become helpful. "What's she like?"
-
-"I've never met her. I only know she's the Senior Clerk at the Royal Betrothal Office, and she's the only one authorized to approve dissolutions." Wren watched a seagull fight another seagull for a scrap of bread. The seagulls in the Outer Isles were particularly aggressive. "The lawyers said she was 'very particular about forms.'"
-
-"What does that mean?"
-
-"Probably that she likes things done properly."
-
-"I like things done properly," Sir Galahad said earnestly. "I always polish my armor before a quest. And I organize my swords by length."
-
-"How many swords do you have?"
-
-"Twelve. It's a family tradition. One for each maiden Sir Galahad the First rescued."
-
-"That's a lot of swords for someone who doesn't like fighting."
-
-Sir Galahad looked uncomfortable. "I mostly just... dust them."
+“Four thousand forms in the Royal Betrothal Office,” Wren told Sir Galahad. “And the only woman who can set us free is on holiday.”
 
 The ferry lurched suddenly, and Captain Marlowe's voice rang out: "Found it! Definitely bird island! See all the birds?"
 
@@ -92,45 +64,11 @@ The door of the cottage opened before they could knock, and a woman appeared. Sh
 
 "Career dissolution, actually," Sir Galahad said quietly. "I'd like to stop being a knight."
 
-"Pemberton family?"
-
-"Yes."
-
-"Third generation?"
-
-"Seventh, technically."
-
-Ms. Parchment made a sound that might have been a laugh. "The Pembertons. Always with the knights. Your great-great-grandfather submitted a resignation request once, you know. Said he wanted to become a candlestick maker. His family had him committed." She shook her head. "The paperwork for THAT was a nightmare."
-
-"Is there any way you could help us?" Wren asked. "I know you're on holiday, but—"
-
-"On holiday. Yes. AWAY from the Office. AWAY from the paperwork. AWAY from the seventeen piles of urgent cases that have been sitting on my desk for decades because the junior clerks can't find the right forms." Ms. Parchment's eye twitched. "Do you have any idea how many forms there are in the Royal Betrothal Office? Four thousand, two hundred, and seventy-three. And that's not counting the subsections. Or the amendments. Or the special appendices for cases involving non-human parties."
-
-"That... does sound like a lot," Wren admitted.
-
-"It IS a lot. And I've memorized them all. Every single one. Form 27-B for standard dissolutions. Form 114-J for cross-species betrothals. Form 892-M for retroactive nullification of clerical errors. Form 17-X for—" She stopped. Blinked. "Wait."
-
-"What?"
+“Pemberton, aren’t you? Always with the knights.” She rubbed the bridge of her nose. “I am on holiday. I promised my sister I wouldn’t so much as think about a form. Especially not…”
 
 "Form 17-X." Ms. Parchment's expression changed. "The Ambiguity Clause. I haven't thought about that one in years."
 
-"What's Form 17-X?" Cornelius asked.
-
-"It's... obscure. Very old. Rarely used. But it might..." She trailed off, staring into the middle distance. "The original betrothal document. Do you have a copy?"
-
-"No, but the Office should have the original."
-
-"Hmm." Ms. Parchment was quiet for a long moment. The birds screamed around them. The wind ruffled her organized garden. Finally, she sighed.
-
-"Come inside," she said. "I need to review some things. And I suppose you'd all like tea."
-
-"You're going to help us?" Wren asked, hardly daring to believe it.
-
-"I'm going to LOOK at the case. That's not the same as helping." Ms. Parchment turned back toward her cottage. "But I admit, the Ambiguity Clause possibility is... intriguing. I do love a good bureaucratic loophole."
-
-"She loves loopholes," Sir Galahad whispered to Wren. "That seems like a good sign."
-
-"She also called my father's resignation request a 'nightmare,'" Wren whispered back. "So let's not get too excited."
+“Come in,” she murmured. “I’ll put the kettle on.”
 
 They followed Ms. Parchment into the cottage, which was exactly as organized as Wren had expected. Every book was alphabetized. Every tea cup was labeled. Every chair had a small sign indicating its optimal weight capacity.
 

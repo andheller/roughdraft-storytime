@@ -1,10 +1,10 @@
 # Chapter 1: Ambition in a Republic Under Strain
 
-Julius Caesar was born in 100 BCE into an old Roman family whose name carried prestige but not overwhelming power. To understand why he mattered so much, it helps to begin not with Caesar alone, but with the Roman Republic he entered.
+When Julius Caesar was born in 100 BCE, Rome had a rule its citizens prized. No king. Voters chose officials for short terms, and a council called the Senate helped direct the government.
 
-The Republic was proud of its traditions. It had elected magistrates, a powerful Senate, and deep suspicion of kingship. Romans liked to tell themselves that they were free because no single man ruled permanently over them. Yet by the first century BCE, the Republic was already under severe strain. Conquest had brought wealth, slaves, and territory on a massive scale. It had also sharpened inequality, competition, and violence. Ambitious nobles fought for office. Generals gained loyal armies. Political arguments increasingly spilled into the streets.
+Who got a voice? Only male citizens could vote. Rich families had far more influence than poor ones. And every Roman victory brought new people into slavery. A general could come home to cheering crowds while the families he had conquered were being sold apart.
 
-Caesar grew up in this unstable world.
+Caesar grew up watching powerful Romans compete to be that general.
 
 He belonged to the patrician Julii, who traced their lineage back to ancient heroes and even, by family legend, to the goddess Venus. Such ancestry was politically useful, but it did not guarantee safety. Caesar's early life was shaped by the struggle between powerful Roman factions, especially the conflict surrounding Gaius Marius and Lucius Cornelius Sulla. Caesar was connected by marriage and family ties to the Marian side. When Sulla became dictator and purged his enemies, Caesar was endangered. He refused to divorce his wife Cornelia when ordered to do so and had to go into hiding for a time.
 
@@ -18,7 +18,7 @@ Debt followed him throughout much of his rise. This was not merely a personal we
 
 This did not make him a modern democrat. Roman politics was not organized like modern party politics, and Caesar was above all interested in power. But he recognized that support from the people could help him outmaneuver aristocratic rivals.
 
-His rise accelerated through key offices. He served as quaestor, aedile, and praetor, each role increasing his visibility. As aedile, he staged lavish public entertainments that impressed Rome and deepened his debts. As pontifex maximus, the chief priest of Rome, he gained both prestige and influence.
+His rise accelerated through key offices. He served as quaestor, helping manage money, then as aedile, overseeing public affairs, and later as praetor, a senior official who could preside over a court. As aedile, he staged lavish public entertainments that impressed Rome and deepened his debts. As pontifex maximus, the chief priest of Rome, he gained both prestige and influence.
 
 Then came one of the most important political arrangements of his life: the First Triumvirate.
 

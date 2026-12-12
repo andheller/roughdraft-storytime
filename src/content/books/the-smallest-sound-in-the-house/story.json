@@ -1,0 +1,20 @@
+{
+	"id": "the-smallest-sound-in-the-house",
+	"title": "The Smallest Sound in the House",
+	"description": "On his first night in a new room, Sol needs one small sound. His sister is sure she can find it.",
+	"ageRange": "6-9",
+	"author": "Roughdraft Stories",
+	"genre": "Bedtime",
+	"tags": [
+		"siblings",
+		"moving",
+		"bedtime"
+	],
+	"chapters": [
+		{
+			"id": 1,
+			"title": "The Smallest Sound in the House",
+			"file": "chapter-1.md"
+		}
+	]
+}

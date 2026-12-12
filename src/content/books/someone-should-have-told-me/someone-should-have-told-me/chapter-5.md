@@ -118,7 +118,7 @@ Mrs. Henderson knocked on the door twenty minutes later.
 
 She was carrying a cat carrier, and inside the carrier was a very small orange kitten—much smaller than any of Scoops' kittens, small enough to fit in a teacup.
 
-"The runt," she said, when Mom opened the door. "My sister's cat had five kittens three weeks ago, and this one isn't thriving. Vet says she needs bottle feeding every two hours, lots of attention, someone who can really focus on her. I'm too old for that. I was going to take her to the shelter, see if they could help, but..." She looked past Mom, at me. "But then I thought about Frankie."
+"The runt," she said, when Mom opened the door. "My sister's cat had five kittens a week ago, and this one isn't thriving. Vet says she needs bottle feeding every two hours, lots of attention, someone who can really focus on her. I'm too old for that. I was going to take her to the shelter, see if they could help, but..." She looked past Mom, at me. "But then I thought about Frankie."
 
 "Me?" I said.
 
@@ -192,13 +192,19 @@ She wasn't angry. She read it twice, and then she laughed—a real laugh, not a 
 
 ---
 
-Peanut slept in my room that first night, in a box with a heating pad and a towel that smelled like my sweater. I set my alarm for every two hours, just like the vet had said. At 2 AM, I fed her with a tiny bottle, and she drank so much that her belly got round like a marble. At 4 AM, I fed her again, and she fell asleep in my hand before she was even done.
+Mom called the vet. Then she put a chart on the refrigerator and wrote her name beside every night feeding.
 
-Bean wanted to help, but he's five, and five-year-olds need their sleep.
+"You forgot somebody," I said.
 
-"I'll do it," I told him. "I'm in charge."
+She handed me the pen. "I was hoping you’d take the one before school. With me."
 
-And this time, I actually was.
+I wrote FRANKIE in my best printing. Bean drew a potato next to it, which he explained was a kitten.
+
+In the morning Mom showed me what the vet had taught her. Peanut fell asleep in my hand. Mom stood beside me, yawning so hard her eyes watered.
+
+"Go sit down," I whispered. "I can do the chart."
+
+And I did.
 
 ---
 
@@ -210,8 +216,6 @@ And this time, I actually was.
 
 *Mrs. Henderson's runt kitten is called Peanut. She is mine now. She fits in one hand. She has to eat every two hours.*
 
-*I'm tired.*
-
-*But I'm also responsible.*
+*Mom's tired. I did the breakfast dishes. I'm responsible.*
 
 *The real kind.*

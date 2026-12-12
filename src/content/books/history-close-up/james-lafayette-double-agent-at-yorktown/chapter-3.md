@@ -14,7 +14,7 @@ It was not enough to listen. James had to persuade. A double agent must provide 
 
 British commanders in Virginia believed many things that made deception easier. They believed in their own professional superiority. They believed rebels were often poorly coordinated. They believed they could still move with relative freedom through the colony. None of those beliefs was entirely foolish. But when held too confidently, they invited mistakes.
 
-During this period James helped report on British troop strength, movements, and expectations. According to later summaries, he gave Lafayette and Washington warning about British reinforcements and other developments that shaped the allied response. That intelligence helped the Americans and French build a blockade around Cornwallis once Yorktown became the focal point.
+The Marquis de Lafayette later praised the information James brought him in a written statement dated 1784. That statement offers a rare glimpse of how much the general valued the man who carried the news.
 
 The setting mattered enormously. Yorktown and Gloucester Point sat opposite one another across the York River. A British army dug in there could be supplied by sea, but it could also be trapped if a hostile fleet controlled the Chesapeake and allied armies closed the land approaches. For that to happen, commanders needed confidence about British dispositions and intentions. Guessing wrong could ruin the entire campaign.
 

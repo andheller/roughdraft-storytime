@@ -1,14 +1,12 @@
-# Chapter 1: The Longest Snack Line in Nutville
+# Chapter 1: The Missing Cartoon
 
-Nutville loved movie night.
+The little tin marked **CARTOON BEFORE THE MOVIE** was empty.
 
-It loved blankets on the grass.
-It loved lanterns hanging from the branches.
-It loved guessing whether the hero would win, whether the villain would trip, and whether Mayor Buttersworth would fall asleep during the slow part and wake up during the loudest explosion.
+Pip Chipmunk held it to his ear and shook it. The lid fell off.
 
-But most of all, Nutville loved popcorn.
+“Can we show the big movie twice?” he asked.
 
-This was a problem.
+“We can barely show it once,” said the mayor, pointing at the queue for popcorn.
 
 By sunset, the line at the snack table had curled past the projector, around the lemonade barrels, and halfway to Walnut Creek.
 Mrs. Hedgehog was still waiting for her first scoop.

@@ -34,7 +34,7 @@ Slowly, unbelievably, it worked.
 
 Not because of the machine. Because everyone already knew where everyone else lived, which is the thing the machine was supposed to figure out and never did.
 
-Mama plucked the final envelope from the fountain rim and handed it to Nutty with a grin.
+Mama plucked the final envelope from the fountain rim. One blue point of a star still showed above the waterline. Tony tucked it under his hat.
 
 "There," she said. "Mail un-chaosed."
 

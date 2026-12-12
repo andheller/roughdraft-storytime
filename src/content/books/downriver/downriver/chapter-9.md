@@ -98,11 +98,7 @@ He thought about Hendricks, and Peterson, and Garrett with his broken arm. He th
 
 He was home. But part of him was still out there, floating on the brown water, watching the shore slide by.
 
-The river had changed him. He knew that now. He was not the same boy who had said goodbye to his parents in April. He was someone new. Someone who had done real work, faced real danger, and come through.
-
-Next year, maybe, he would do it again.
-
-But for now, he was home. And home was good.
+From the kitchen came the scrape of a chair. His father was winding the clock.
 
 Samuel went inside. His mother had made up his bed with clean sheets, and his pillow smelled like lavender from the drawer where she kept it.
 

@@ -1,5 +1,12 @@
 # Chapter 1: The Young Nobleman Who Chose a Distant War
 
+**Four stops on the journey**
+
+- 1777 · A nineteen-year-old arrives in America.
+- 1781 · He serves in Virginia during the Yorktown campaign.
+- 1789 · Revolution breaks out in his own country, France.
+- 1830 · He returns to public life during another French uprising.
+
 In 1777, the Marquis de Lafayette was nineteen years old, rich, well connected, and already restless.
 
 He had been born Marie-Joseph Paul Yves Roch Gilbert du Motier, a name almost as long as a sentence, into one of the old noble families of France. He inherited the title of marquis while he was still a child. His father had been killed in battle during the Seven Years' War. His mother died when Lafayette was young as well. He grew up surrounded by privilege, but also by absence. He belonged to the highest level of French society, yet he came of age in a world shaped by war, debt, and arguments about power.
@@ -14,7 +21,14 @@ France had not yet formally entered the war on the side of the Americans. The Fr
 
 His family objected. The king objected. Orders were issued to stop him from sailing. Lafayette kept going.
 
-This was one of the patterns that would define his life. He could be loyal, brave, and generous. He could also decide that his own sense of duty outranked the instructions of governments, ministers, and even monarchs. Sometimes that made him admirable. Sometimes it placed him in impossible situations. In 1777, it carried him toward the Atlantic.
+This was one of the patterns that would define his life. He could be loyal, brave, and generous. He could also decide that his own sense of duty outranked the instructions of governments, ministers, and even monarchs. Sometimes that made him admirable. Sometimes it placed him in impossible situations. **Four stops on the journey**
+
+- 1777 · A nineteen-year-old arrives in America.
+- 1781 · He serves in Virginia during the Yorktown campaign.
+- 1789 · Revolution breaks out in his own country, France.
+- 1830 · He returns to public life during another French uprising.
+
+In 1777, it carried him toward the Atlantic.
 
 He bought a ship, La Victoire, and left Europe despite official efforts to block the voyage. Crossing the ocean was not romantic in the ordinary way. It meant weeks at sea, uncertain weather, cramped quarters, and the constant risk that the whole venture might end in failure before it began. Yet the crossing also gave Lafayette time to think about what he was choosing. He was not sailing to a parade. He was sailing into a hard war whose outcome was far from certain.
 

@@ -2,13 +2,11 @@
 
 In November 1778, George Washington directed Benjamin Tallmadge to organize an intelligence service in and around New York City.
 
-That sentence sounds neat. The reality was not.
+Start with one question Washington needed answered in 1778. What was happening in British-held New York?
 
-New York was the center of British power in North America. British soldiers filled the city. Loyalists moved through its streets. Ships connected the harbor to the wider empire. Merchants, officers, refugees, servants, prisoners, and laborers all carried news, rumors, and opportunity. To gather useful information there, the Americans needed people who could move through ordinary life without looking like spies.
+Picture a report traveling west to east from the city across Long Island, then north across the Sound. Robert Townsend, a merchant who joined the ring in 1779, wrote as Samuel Culper Jr. Austin Roe carried news toward Setauket. There, Tallmadge’s old friend Abraham Woodhull used the name Samuel Culper. Caleb Brewster knew the water crossing to Connecticut.
 
-Tallmadge began with what he knew best: Long Island and the people he trusted there.
-
-One of his most important contacts was Abraham Woodhull of Setauket, who used the alias Samuel Culper. Woodhull could travel into Manhattan and back through local routes and family connections. Another vital member was Caleb Brewster, a daring whaleboat operator who could carry messages across Long Island Sound. Austin Roe served as a courier between Setauket and the city. Later Robert Townsend, writing as Samuel Culper, Jr., became one of the most valuable observers inside British-held New York.
+Four people, four different stretches of the journey. If you lose track of the names, follow the letter.
 
 Townsend was especially useful because he could listen without attracting much notice. He worked as a merchant and had access to circles where military and political information traveled. Good intelligence often comes not from spectacular theft but from careful listening in places where powerful people grow careless.
 

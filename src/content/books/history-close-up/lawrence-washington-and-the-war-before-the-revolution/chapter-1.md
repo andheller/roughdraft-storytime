@@ -1,12 +1,8 @@
 # Chapter 1: An Older Brother in an Expanding Empire
 
-Long before George Washington became a soldier, a surveyor, a general, and the first president of the United States, he was a younger boy in a large Virginia family, studying the example of someone older, stronger, and already tested by the wider world. That older figure was Lawrence Washington, his half-brother.
+George Washington was nine when his older half-brother Lawrence faced disaster in the Caribbean. At Cartagena, a Spanish port in what is now Colombia, a huge British expedition would lose thousands of men, many to disease. Lawrence survived. The admiral he served under would give his name to a home George later made famous.
 
-Lawrence was born in 1718, more than a decade before George. They had the same father, Augustine Washington, but different mothers. In big colonial families, that kind of arrangement was not unusual. What mattered was not the label but the fact of the relationship. Lawrence belonged to the generation of Washington sons who reached adulthood first. George, born in 1732, grew up looking at the path Lawrence had already begun to travel.
-
-To understand why Lawrence mattered so much, it helps to picture Virginia as it was in the first half of the eighteenth century. The colony was prosperous for some people, especially tobacco planters with land, labor, and connections. Its leading families thought of themselves as British subjects, proud members of a growing empire tied to Atlantic trade. They read English books, followed news from London, and paid close attention to royal policy, naval victories, and imperial rivalry with Spain and France. The world of the Potomac River was not isolated. It was connected to warships, merchants, and political arguments thousands of miles away.
-
-Lawrence grew up inside that imperial mindset. As a young man he was sent to England for schooling, a mark of family ambition and status. Such a journey did more than improve a student's manners or handwriting. It taught colonial elites how closely their fortunes were linked to Britain. Virginia's rising families expected their sons to learn the habits of gentlemen, move comfortably inside imperial society, and return home prepared to lead.
+The brothers shared a father, Augustine, but had different mothers. Lawrence had gone to school in England. To a young Virginian like him, Britain’s navy offered a chance to see the world and make a name for himself.
 
 Then the empire called for soldiers.
 

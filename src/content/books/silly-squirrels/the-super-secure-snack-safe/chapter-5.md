@@ -98,7 +98,7 @@ They rolled it to the town square, polished off the flour, and painted new words
 
 Papa went home with the wooden box.
 
-At dinner that night, he locked away a fresh batch of emergency cookies and slipped the key into his vest pocket.
+At dinner that night, he locked away a fresh batch of emergency cookies and aimed the key at his vest pocket without looking.
 
 "Simple," he said with a proud nod. "Elegant. Reliable."
 
@@ -122,7 +122,7 @@ Nutty leaned back in his chair, grinning.
 
 Everyone shouted, "NO!"
 
-Then, from the pocket of Papa's trumpet necklace hanging by the door, came a tiny metallic clink.
+Then, from inside the trumpet hanging by the door, came a tiny metallic clink.
 
 The key.
 

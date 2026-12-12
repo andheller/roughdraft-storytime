@@ -138,7 +138,7 @@ Even the ones who were just trying to return a pie dish.
 
 4. **The people of Concord really did hide their weapons** in creative places—barns, fields, false walls, and even a chicken coop.
 
-5. **Nobody knows who fired the first shot** at Lexington and Concord. It's called "the shot heard round the world," but its origin is still a mystery.
+5. **Nobody knows who fired first on Lexington Green.** The phrase “the shot heard round the world” comes from Ralph Waldo Emerson’s poem about the later fighting at Concord’s North Bridge.
 
 6. **Longfellow’s famous poem** first appeared in 1860. Its lone hero makes a great story, but many people carried the alarm.
 

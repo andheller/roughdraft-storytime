@@ -8,7 +8,7 @@ By the time he met Benjamin Franklin in London in 1774, he needed a new beginnin
 
 This timing mattered.
 
-A writer landing in a colony at peace would have found smaller topics. Paine entered British America when arguments about taxes, representation, and authority were moving toward war. He began publishing quickly. One of his early essays condemned the slave trade, which shows something important about him from the start: he was drawn to broad moral claims and wrote as if public argument should reach ordinary readers, not just elites.
+Paine arrived as arguments about taxes and representation were spilling into the streets. He quickly began publishing. Some writers credit him with a pseudonymous essay against the slave trade, “African Slavery in America.” It appeared under a pen name, and we cannot be sure he wrote it.
 
 This style became his greatest strength.
 

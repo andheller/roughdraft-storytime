@@ -2,11 +2,11 @@
 
 The annex smelled like sawdust, fresh paint, and lemon oil that had decided to live here. The round shape on the bench wasn’t just round; it was the Golden Acorn, cradled in a padded ring, halfway through a careful polish. A fan hummed. A note sat under a paperweight shaped like a star.
 
-Brigsley Badger looked up from a brace bracket. “You made good time,” he said, not surprised, not guilty—busy. “The pedestal base was wobbling again. I borrowed the acorn at four, left a note with the mayor’s office.” He lifted the paperweight and turned the card over. The ink showed through faintly on the wrong side. “Ah. Paper’s heavier than it looks.”
+Brigsley Badger looked up from a brace bracket. “You made good time,” he said, not surprised, not guilty—busy. “The pedestal base was wobbling again. I borrowed the acorn at four yesterday and wrote a note for the mayor’s office.” He lifted the paperweight and turned the card over. The ink showed through faintly on the wrong side. “Ah. I forgot to deliver it.”
 
-Nutty read the card: Borrowed for brace repair. Return by noon. —B.B. Lemon oil in progress. He held it up. “Your note went invisible.”
+Nutty read the card: Borrowed for brace repair. Return by noon. —B.B. Lemon oil in progress. He held it up. “Your note stayed home.”
 
-“It does that when I forget which way is up,” Brigsley said. “Apologies for the alarm.” He nodded at the bikes. “Clever. Cake rack. Balloon hook. Acorn cradle. You planned for the town we actually have.”
+“It does that when I’m in a hurry,” Brigsley said. “Apologies for the alarm.” He nodded at the bikes. “Clever. Cake rack. Balloon hook. Acorn cradle. You planned for the town we actually have.”
 
 “That was the idea,” Mama said. “Can we help finish?”
 
@@ -35,4 +35,3 @@ The Spring Fling began on schedule. Music threaded through the square. Children 
 They parked together and listened. The town made its own engine—a steady, warm sound of doors, feet, greetings, and someone’s clarinet trying its best. Over it, three small horns answered only when needed.
 
 On the stage, the Golden Acorn held still on its new brace and collected sunlight like a promise properly framed.
-

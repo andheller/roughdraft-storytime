@@ -1,24 +1,18 @@
-# Chapter 1: The Festival Needs Wow
+# Chapter 1: A Kite for the Orchard
 
-The annual Nutville Kite Festival had one problem.
+Every year Mrs. Appleby sent a kite to the Nutville festival. This year she sent a note instead.
 
-It had plenty of kites.
-Beautiful kites. Silly kites. One kite shaped like a pear wearing spectacles.
+*Expecting forty-seven baby finches to hatch. Can’t leave the orchard. Tell me what the sky looks like.*
 
-What it did not have, according to Mayor Buttersworth, was wow.
+Mama folded the note. “Why tell her? Let’s take the festival to her.”
 
-"We need a grand finale!" he declared at the planning meeting. "A marvel! A spectacle! Something that makes the whole town point upward and say, 'Oh my acorns!'"
+“The wind keeps changing over the orchard,” Tony objected.
 
-Nutty's ears shot up instantly.
+Nutty turned the festival map around. It didn’t help.
 
-Point upward? Spectacle?
-That was invitation-level language.
+“We could fly something over the trees ourselves,” he said. “Something big enough for forty-seven little pairs of eyes.”
 
-Mama Nutwobble was already bouncing in her chair. "We could make the biggest kite ever!"
-
-Papa Nutwobble raised a thoughtful paw. "Or a kite that serves snacks."
-
-Grandma Nutwobble looked at both of them and said, "No flames."
+Grandma Nutwobble looked over her spectacles and said, "No flames."
 
 Nobody had said anything about flames, which was not comforting.
 
@@ -36,6 +30,6 @@ Grandma sighed into her tea.
 
 It did not stop anyone.
 
-By the end of the meeting, the whole plan had grown ribbons, flags, a brass horn, and something Papa kept calling the Aerial Snack Shelf.
+By the end of the morning, the whole plan had grown ribbons, flags, a brass horn, and something Papa kept calling the Aerial Snack Shelf.
 
 The Nutville Kite Festival was about to become much more airborne than anyone sensible preferred.

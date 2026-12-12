@@ -1,24 +1,12 @@
 # Chapter 3: Teaching an Army to Move as One
 
-Baron von Steuben's training system worked because it was concrete.
+Imagine trying to teach a hundred people something new. Now imagine the words you need are in a language you barely speak.
 
-He did not arrive at Valley Forge and speak in vague terms about discipline, courage, and excellence. He broke military action down into repeated steps. How should a soldier stand in line? How should a musket be loaded? How should ranks form and wheel? How should a bayonet be used? Where should officers position themselves? What commands should be standardized so that units from different states and regiments could understand one another immediately?
+Steuben had interpreters, a booming voice and a willingness to look ridiculous. When a translation took too long, he could step forward and show everyone what he meant. An officer doing the work himself made quite an impression.
 
-These questions sound technical, but they are really questions about survival.
-
-A battlefield in the eighteenth century was noisy, smoky, and confusing. Powder fouled muskets. Men lost sight of one another. Orders could be missed. Fear moved through ranks as quickly as rumor. Under such conditions, any action that had not become habit might fail at the worst possible moment. A trained army does not become fearless. It becomes more reliable while afraid.
-
-Von Steuben understood this deeply. He also understood that Americans were not Prussians. He could not simply copy a European system without adaptation. The Continental Army contained men from many colonies, with different backgrounds and levels of experience. Some had served for years. Others were newer. Some officers were competent; others had gained rank faster than knowledge. Training had to raise the whole army without pretending all its parts were identical.
-
-The model company gave von Steuben a way to begin. He trained this smaller group directly and rigorously. Then the men who learned under him helped instruct others. This method turned one expert center into a wider teaching system. In modern language one might call it scaling instruction. In camp it looked like repetition, correction, and visible example.
-
-Von Steuben also emphasized bayonet drill. This mattered because the bayonet had often been underused or poorly taught in the American army. British regulars relied on disciplined movement and shock. If American soldiers were to face them without collapsing, they needed more confidence in close-order action. Bayonet practice was not only about stabbing. It was about steadiness under pressure, alignment, and the willingness to move forward together.
-
-Another of von Steuben's great contributions was his attention to clarity. He simplified commands and procedures so that instructions could be understood and repeated more consistently. Military excellence does not always come from adding complexity. Often it comes from reducing confusion.
+He began with a small group called the model company. Its members went back to teach their friends. Soon a soldier might be learning from a neighbor who had been just as puzzled as he was a week earlier.
 
 Accounts of his manner during training made him memorable. He was energetic, forceful, and often loudly expressive. Because his English was limited at first, he worked through interpreters and also through demonstration. He would show a maneuver, spot an error, and react strongly when things went wrong. Soldiers found him vivid rather than dull. That helped. Men are more likely to remember instruction when it comes attached to personality.
-
-Yet the personality mattered less than the results.
 
 By the time the army left Valley Forge, American troops were moving with greater confidence and cohesion. Later that year at the Battle of Monmouth in June 1778, the Continental Army fought British regulars in a hard, exhausting engagement and did not break apart the way poorly trained forces might have. Monmouth was not a simple American victory, but it showed clear improvement. The army could hold, maneuver, and fight with more consistency than before.
 

@@ -16,11 +16,7 @@ Then the regulars held. The militia re-formed. Washington's cavalry struck. The 
 
 The result was devastating.
 
-Morgan had created a double envelopment, a battle in which the enemy is attacked from multiple sides. It is the kind of maneuver people often associate with great captains of ancient or European history. At Cowpens, it was done by an American backcountry officer using militia, Continentals, and cavalry in careful sequence.
-
-This victory was not luck. It was thought.
-
-Morgan read Tarleton correctly. He read his own men correctly. He read the moment correctly. That is why Cowpens still stands out. Some victories come from brute advantage. Cowpens came from understanding.
+Morgan’s men had surrounded their opponents on several sides. Later writers called it a double envelopment. For Morgan, the achievement had begun long before the fighting, in conversations with men who knew he understood their fears.
 
 Morgan's health, however, was failing. Years of service and chronic pain made sustained command difficult. He could win brilliantly and still not remain in the field for long. That too is part of the story. Great commanders are still trapped inside mortal bodies.
 

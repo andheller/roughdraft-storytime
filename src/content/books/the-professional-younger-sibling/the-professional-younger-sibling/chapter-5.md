@@ -92,6 +92,14 @@ I was still the youngest. That hadn't changed. But somewhere along the way, watc
 
 I still get extra dessert sometimes. I still make the sad eyes when I want an extra story at bedtime. I'm not a totally reformed professional younger sibling.
 
+I told Mom about the salt. She called Alex and Jordan downstairs so I could tell them too.
+
+"Does this mean you’re doing our dishes?" Jordan asked.
+
+"It means I’m doing the entire kitchen," I said.
+
+Alex handed me a toothbrush. Apparently the little line between the sink and the counter has a name, and I am responsible for it.
+
 Now when I watch my family, Alex organizing everything so it doesn't fall apart, Sam noticing what everybody else misses, Jordan turning every ordinary thing into a louder, brighter version of itself, I don't just see opportunities. I see my people.
 
 And if I'm being honest, which I'm trying to do more often these days, helping them is better than any amount of extra dessert.

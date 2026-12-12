@@ -80,9 +80,17 @@ Uncle Nate nodded. "You did the work. The pay's not thanks—it's what you earne
 
 ---
 
-The crew scattered after that.
+Before the crew scattered, Samuel caught Hendricks by the sleeve.
 
-Some headed into the city, looking for food or drink or beds in boarding houses. Some had family in St. Louis and went to find them. Some, like Hendricks, would sign on to another raft heading back upriver, making the trip in reverse.
+"I owe you for the postage." He opened his palm. "Can you change a dollar?"
+
+Hendricks studied the four coins as if he were thinking it over.
+
+"Tell you what. Next spring, when some scared boy wants to write his mother, pay his postage."
+
+He closed Samuel’s fingers over the money.
+
+The men scattered. Some headed into the city, looking for food or drink or beds in boarding houses. Some had family in St. Louis and went to find them. Some, like Hendricks, would take a steamboat upriver to join another crew for the run south.
 
 Samuel stood on the empty wharf and looked at the city.
 

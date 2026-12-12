@@ -2,15 +2,11 @@
 
 Mercy Otis Warren entered the Revolution as a writer before she became widely known as a historian.
 
-During the years before independence, she used drama and satire to attack British officials and colonial loyalists. Satire is a difficult weapon to use well. It requires wit, timing, and enough confidence to make enemies. Warren had all three.
+What if the governor walked onstage under the name Rapatio? Say it out loud. It sounds a little like “rapacious,” a word for somebody who grabs everything in sight.
 
-Her plays and political writings mocked what she saw as corruption, arrogance, and the dangerous growth of power without accountability. In works such as *The Adulateur* and later dramatic pieces, she translated political conflict into recognizable characters and sharp scenes. Readers could see arguments about authority, manipulation, and liberty not as dry theory, but as human behavior.
+That was Warren’s trick in *The Adulateur*. Her readers could recognize Massachusetts governor Thomas Hutchinson in a character with a ridiculous name. That kind of joke is satire. Once you have laughed at a powerful man, it can be easier to question him.
 
-This was important in a culture where print shaped public feeling.
-
-The American Revolution was a war of muskets and artillery, but it was also a war of pamphlets, broadsides, newspapers, sermons, and letters. People had to be persuaded before they would endure sacrifice. Mercy's writing helped build that climate of resistance in Massachusetts and beyond.
-
-She was not alone, of course. Samuel Adams, John Adams, pamphleteers, printers, and local committees all contributed to the patriot argument. Yet Warren's presence inside that world matters precisely because it shows the Revolution was intellectually larger than the list of officeholders usually memorized in school.
+Printed scenes traveled from reader to reader, just as pamphlets and newspaper articles did.
 
 She corresponded with major figures of the era, including Abigail Adams and John Adams. Her friendship with Abigail was especially important because both women understood that politics reached deep into household life. Supplies, fear, distance, illness, and uncertainty all shaped what war meant at home. Mercy wrote from within that reality, not from a platform above it.
 

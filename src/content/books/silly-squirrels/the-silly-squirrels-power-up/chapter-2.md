@@ -84,14 +84,10 @@ The mice watched from their new jewelry-box house. They did not seem impressed, 
 
 "So," Papa said, leaning against the rock with the satisfied look of someone who has lost his eyebrows in the name of progress, "what do we do with a working steam engine?"
 
-Nutty flipped to a new page in his notebook. There was a drawing of something pointed, with fins, and a trail of steam coming out the back.
+The smallest mouse stood up on her tiny chair and pointed at the mill wheel.
 
-"We build a rocket," he said.
+“Could we have our jobs back?”
 
-Papa looked at the drawing.
+“What jobs?” asked Mama.
 
-Mama looked at the drawing.
-
-Grandma looked up from her knitting.
-
-"Goggles," she said firmly.
+“Night shift,” said the mouse. “We make the flour.”

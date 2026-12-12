@@ -2,11 +2,7 @@
 
 In 1781, the American Revolution moved south, and Lafayette moved with it.
 
-He was only twenty-three years old, yet Washington gave him one of the hardest assignments in the war: command in Virginia against British forces led by Charles Cornwallis, one of Britain's most capable generals. The task was almost impossible if described in blunt military terms. Lafayette had too few troops, too little equipment, and no room for a disastrous defeat. He needed to protect Virginia as much as he could while avoiding the kind of battle that might destroy his entire force.
-
-This was not the kind of mission that produces glamorous paintings. It required caution, intelligence, and self-control.
-
-Lafayette had matured enough to handle it.
+At twenty-three he was responsible for an army in Virginia. Washington needed him to keep it together while Cornwallis moved through the state. Every day brought urgent requests for help. Lafayette had to decide which promises he could keep.
 
 Cornwallis was dangerous precisely because he was aggressive. British forces under Benedict Arnold and later under Cornwallis raided through Virginia, burning supplies and shattering confidence. Virginia was not just another colony. It was large, politically important, and closely tied to Washington himself. If the British could dominate it, they could damage both American resources and American morale.
 

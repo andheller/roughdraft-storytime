@@ -1,14 +1,6 @@
 # The Investigation
 
-I need to pause here and admit something uncomfortable: I don't know exactly what happened in the two weeks between the bridge meeting and the Harvest Festival.
-
-My sources become remarkably vague during this period. There are references to "preparations" and "difficulties" and, ominously, "the incident with the goat," but no details. One letter suggests that Edmund nearly gave up twice. Another indicates that Rosalind's sisters became suspicious and had to be distracted with an elaborate scheme involving a false suitor.
-
-What I can tell you is this: on the morning of the Harvest Festival, both kingdoms woke to discover that something had gone terribly wrong.
-
-And by "terribly wrong," I mean: the parents had finally noticed.
-
----
+Two weeks later, on the morning of the Harvest Festival, both sets of parents finally noticed.
 
 In Easthollow, Queen Mathilda the Stern was having a very stern morning.
 

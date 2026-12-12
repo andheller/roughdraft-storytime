@@ -1,5 +1,11 @@
 # Chapter 1: Too Much Mail
 
+Tony carried one envelope in his hat. A blue star covered the flap. On the front a small paw had written **TO THE PERSON WHO READS ON THURSDAYS**.
+
+“I know just where that goes,” he told the little mouse who’d posted it.
+
+Then a wheel came off his cart.
+
 Tony the Delivery Fox had too much mail.
 
 Not a little too much. Not "oh, I'll make two trips" too much. The kind of too much where your cart is stacked so high with envelopes that you have to peek around them sideways just to see if the road is still there.

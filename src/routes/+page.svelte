@@ -1080,7 +1080,7 @@
 					<div class="control-search-row">
 						<select class="control-input" aria-label="Recommended ages" bind:value={ages}>
 							<option value="">All ages</option>
-							{#each ['4-7', '6-9', '8-12', '10-14', '11-15'] as band}
+							{#each ['4-7', '6-9', '8-12', '10-14', '11-15'] as band (band)}
 								<option value={band}>Ages {band.replace('-', '–')}</option>
 							{/each}
 						</select>

@@ -4,7 +4,9 @@ On January 10, 1776, Thomas Paine published *Common Sense*.
 
 It is difficult now to feel how shocking that pamphlet was in its own moment. Today Americans know that independence came. In early 1776, it was still a choice, and not everyone wanted to make it.
 
-Paine pushed hard.
+“A long habit of not thinking a thing wrong, gives it a superficial appearance of being right,” Paine wrote in his introduction.
+
+Try that idea on a school rule. If the tallest child has always gone first at lunch, does that make it fair? Paine wanted readers to ask a much bigger version of that question about kings.
 
 He argued that the colonies should not merely complain about taxes or seek better treatment inside the British Empire. They should separate entirely. He attacked monarchy itself and treated hereditary rule as absurd. He said America had no reason to remain tied to an island kingdom that had become more burden than protection.
 

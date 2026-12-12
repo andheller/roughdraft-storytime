@@ -52,40 +52,18 @@ Nothing drifted.
 Nothing coated the mayor.
 
 The line moved quickly.
-The movie finally started.
-Lantern light glowed over blankets and trees.
-Nutty sat between Mama and Papa with a bowl in his lap and a broom still leaning against his shoulder.
+The mayor reached for the reel.
 
-On the screen, the hero crossed a mountain in a snowstorm.
-Nutty looked at the last few popcorn drifts near the bandstand and winced.
+“Wait,” said Pip. “There’s a cartoon first.”
 
-Papa offered him more snacks.
-"Want extra butter?"
+Up went his paws. Two pointed ears filled the screen. Mama made a rabbit. Tony curled his tail into a forest. From somewhere behind them came a deep, hungry growl.
 
-Nutty stared at him.
-"Too soon."
+“Sorry,” said Papa. “That was me.”
 
-Grandma sat behind them in a folding chair.
-"What did we learn tonight?" she asked.
+The wolf chased the rabbit through the forest until the rabbit ducked into a cave. The cave closed its mouth.
 
-Nutty answered without taking his eyes off the screen.
-"When solving a small problem, do not build weather."
+“Papa!” cried Pip.
 
-"Good," said Grandma.
+“What? It was a very small piece of popcorn.”
 
-Mama added, "Also do not hide extra booster belts in public machines."
-
-Papa coughed.
-"That sounds unfairly specific."
-
-At the funniest part of the film, the whole park laughed together.
-Mrs. Hedgehog shared a bowl with Pip Chipmunk.
-Tony passed spare blankets down the row.
-Mayor Buttersworth stayed awake all the way through the ending, although he did jump when a late kernel cracked under somebody's foot behind him.
-
-Movie night had started late, gotten stranger than anyone planned, and nearly turned into a snack-based blizzard.
-But it was still movie night.
-And in Nutville, that counted as success.
-
-Especially if there was popcorn.
-Just not from the sky.
+The audience demanded an encore. This time Papa played a mountain, under strict instructions to keep his mouth shut.

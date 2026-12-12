@@ -1,0 +1,18 @@
+{
+	"title": "Dust Calloway",
+	"description": "A marshal and a mule in a West where the weather has ideas of its own.",
+	"stories": [
+		{
+			"id": "dust-calloway-and-the-sky-coach-robbers",
+			"folder": "dust-calloway-and-the-sky-coach-robbers",
+			"title": "Dust Calloway and the Sky Coach Robbers",
+			"description": "When a floating stagecoach starts raining stolen silver over Cinder Flats, Marshal Juniper \"Dust\" Calloway has to outwit a flying outlaw, stop a dynamite escape, and ride straight into a green storm."
+		},
+		{
+			"id": "dust-calloway-and-the-canyon-of-bones",
+			"folder": "dust-calloway-and-the-canyon-of-bones",
+			"title": "Dust Calloway and the Canyon of Bones",
+			"description": "A town disappears from the map every time the wind blows. Dust has until sundown to get it back, and Bishop has strong opinions about the way home."
+		}
+	]
+}

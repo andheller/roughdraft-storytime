@@ -61,7 +61,7 @@ Here's what I learned:
 
 2. **Being scared is normal.** Every single person I met during the war was scared of something. The brave ones just didn't let it stop them.
 
-3. **People matter more than pie.** I know. I can't believe I said it either. But it's true. The best parts of those four years weren't the battles or the victories -- they were the people. James. Uncle Harold. A French general who taught a lost kid to read a map.
+3. **People matter more than pie.** I know. I can't believe I said it either. But it's true. The best parts of those nearly five years weren't the battles or the victories -- they were the people. James. Uncle Harold. A French general who taught a lost kid to read a map.
 
 4. **That said, pie is still really important.** Never let anyone tell you otherwise.
 

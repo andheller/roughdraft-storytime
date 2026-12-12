@@ -8,31 +8,15 @@ Files were everywhere. Stacked on tables, spread across the floor, pinned to the
 
 Wren carefully navigated around a pile of yellowed papers. "You've been busy."
 
-"I haven't slept. I had a dolphin bring me files from the Office's auxiliary storage facility." Ms. Parchment turned to face them, and Wren saw that her eyes were slightly manic behind her spectacles. "Do you know what I found?"
+“The dolphin brought the files at dawn,” said Ms. Parchment. “Read the name in the little box.”
 
-"Something good?" Sir Galahad asked hopefully.
+“Cornelius of Ashenmount Estate,” Wren read.
 
-"Something FASCINATING." Ms. Parchment grabbed a document from the nearest pile and thrust it at Wren. "This is the original betrothal filing. Look at it. LOOK at it carefully."
+“Now the species.”
 
-Wren looked. It was a standard form—boxes and lines and official stamps—but the handwriting was almost illegible. "I can barely read this."
+“There isn’t one.”
 
-"That's because Marmaduke Pennywhistle the Younger had terrible penmanship. But look HERE." Ms. Parchment pointed at a specific box. "The betrothed party field. What does it say?"
-
-Wren squinted. "'Cornelius of Ashenmount Estate.' That's what we already knew."
-
-"Yes, but look at what it DOESN'T say." Ms. Parchment's smile was almost feral. "There's no species designation. No title. No identifying numbers. Just 'Cornelius of Ashenmount Estate.'"
-
-"So?"
-
-"SO, young lady, this creates what we in the bureaucracy call a 'fatal ambiguity.'" Ms. Parchment began pacing, stepping over files with the ease of long practice. "The form ASSUMES that the betrothed party is clearly identified. But 'Cornelius of Ashenmount' is not a clear identification. It's practically MEANINGLESS."
-
-Cornelius raised a claw. "I beg your pardon. I'm Cornelius of Ashenmount."
-
-"Yes, YOU are. But you're not the only one."
-
-"Well, yes, there are forty-seven Corneliuses at the university—"
-
-"I'm not talking about the university." Ms. Parchment grabbed another document. "I'm talking about THIS."
+“Precisely.” Ms. Parchment slid a second document across the table.
 
 It was a birth certificate, old but well-preserved. At the top, in elegant calligraphy, it read:
 
@@ -44,33 +28,17 @@ Wren stared at it. "There's a HUMAN prince named Cornelius? From the Ashenmount 
 
 "The Ashenmount Royal Estate is different from the Ashenmount Dragon Territory, but they share a name. A very old name. Goes back centuries. And seventeen years ago, when your betrothal was filed, there was indeed a human baby named Cornelius associated with Ashenmount."
 
-"So the clerk might have meant—"
+"Two Corneliuses. One box." Wren took the paper by its edges. "You could transfer the betrothal to him."
 
-"The clerk didn't specify WHICH Cornelius. The form just says 'Cornelius of Ashenmount Estate.' That could refer to the dragon Cornelius OR the human prince Cornelius. The paperwork doesn't clarify."
+Ms. Parchment beamed. "You’d make a splendid clerk."
 
-Cornelius sat down heavily, which caused several stacks of paper to flutter. "Are you saying this entire situation is because of a NAMING coincidence?"
+“But I don’t want to marry a prince either,” Wren said.
 
-"I'm saying it's because of inadequate documentation practices. But yes, essentially." Ms. Parchment looked almost gleeful. "Form 17-X, the Ambiguity Clause, allows for the reinterpretation of betrothal agreements when the original filing contains a fatal ambiguity. If we can prove that 'Cornelius of Ashenmount' could reasonably refer to EITHER party, we can petition to have the betrothal reassigned."
+“He’s eighteen,” said Ms. Parchment. “That means he can sign a mutual dissolution with you. Form 88-C.”
 
-"Reassigned to the prince," Wren said slowly. "The human prince."
+“And if he won’t?”
 
-"Exactly."
-
-"But wait." Sir Galahad was frowning. "Wouldn't that just create a NEW problem? Now Lady Wren would be betrothed to some prince she's never met."
-
-"A human prince," Ms. Parchment said. "Which is what her parents presumably wanted in the first place. A traditional match. Nothing unusual. Nothing requiring special cross-species documentation."
-
-"But I don't WANT to be betrothed to anyone," Wren protested. "That's the whole point!"
-
-"Patience." Ms. Parchment held up another form. "This is where it gets interesting. Prince Cornelius Ashworth is eighteen years old. He reached the age of majority three months ago. According to Betrothal Law, once a party reaches majority, they can formally contest any pre-arranged betrothal by filing a Form 88-C, the 'Mutual Dissolution by Consent of Both Parties.'"
-
-"So if the betrothal is transferred to the prince—"
-
-"And the prince agrees to dissolve it—"
-
-"Then it's over? Just like that?"
-
-"Just like that. Assuming, of course, that the prince cooperates." Ms. Parchment's expression sobered slightly. "I don't know Prince Cornelius personally. He might be delighted to dissolve a surprise betrothal. Or he might be... less cooperative."
+For once, Ms. Parchment had nothing to say.
 
 Wren thought about this. "What do we know about him?"
 
@@ -110,23 +78,9 @@ Cornelius made a sound that might have been a laugh. "Well, well."
 
 "I'm not a mode of transportation," Cornelius grumbled. "I'm a scholar."
 
-"You're both. Most things in life are multiple things." Ms. Parchment handed Wren the stack of documents. "Take these. You'll need them for the formal petition. Form 17-X, Form 88-C, copies of the original filing, the birth certificate, and my preliminary assessment. All properly notarized."
+Ms. Parchment handed Wren the notarized forms. “A word of advice. A prince may like beetles and still have a taste for politics.”
 
-"You notarized them already?"
-
-"I notarized them SEVENTEEN years ago. I told you, I knew about this case. I've been waiting for someone to actually DO something about it." She allowed herself a small smile. "I'm glad someone finally did."
-
-Wren tucked the documents carefully into her specimen bag (which was surprisingly waterproof and organizationally sound). "Thank you, Ms. Parchment. Truly."
-
-"Don't thank me yet. The paperwork is only half the battle. You still need to convince a prince to give up a perfectly good betrothal."
-
-"It's not a perfectly good betrothal. It's a clerical error."
-
-"To you, it's an error. To someone else, it might be an opportunity." Ms. Parchment's expression was unreadable. "Princes have been known to enjoy advantageous marriages. Even accidental ones."
-
-"But you said he was interested in beetles—"
-
-"Interest in beetles does not preclude interest in politics. Just... be careful. Princes are unpredictable. Especially young ones."
+Wren tucked the papers in her specimen bag.
 
 Sir Galahad raised his hand. "What about my situation? The knight thing?"
 

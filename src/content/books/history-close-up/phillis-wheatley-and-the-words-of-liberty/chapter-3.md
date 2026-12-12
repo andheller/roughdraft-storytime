@@ -4,7 +4,13 @@ Phillis Wheatley lived in Boston at a moment when political language was catchin
 
 The city was one of the great centers of imperial argument in British North America. Crowds had protested taxes. The Boston Massacre had sharpened anger. Tea had been dumped into the harbor. British authority and colonial resistance were colliding more openly each year. Newspapers, sermons, pamphlets, and speeches carried ideas through streets already tense with possibility.
 
-Phillis was not outside that atmosphere. She absorbed it and wrote within it.
+Listen to two lines of her earlier poem “On Being Brought from Africa to America.” She quotes a prejudice she heard around her.
+
+> Some view our sable race with scornful eye,
+>
+> “Their colour is a diabolic die.”
+
+“Sable” means black. Listen to the rhyme of *eye* and *die*. Then comes a command directed at the very people judging her. “Remember, Christians,” she writes, reminding them that Black people share the same promise of heaven.
 
 In 1775 she composed a poem addressed to George Washington, praising him in elevated language as leader of the American cause. The poem imagined Columbia, a poetic figure for America, and presented the revolutionary struggle in grand heroic terms. Washington responded respectfully and invited Phillis to visit him in Cambridge, where he was commanding the Continental Army.
 

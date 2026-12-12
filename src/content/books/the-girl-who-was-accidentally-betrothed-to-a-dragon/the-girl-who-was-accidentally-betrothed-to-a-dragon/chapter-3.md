@@ -79,21 +79,9 @@ Sir Galahad's brow furrowed beneath his visor. "A bureaucrat?"
 
 "The betrothal is between her and me," Cornelius added. "Which neither of us wants. So we're trying to fix it."
 
-"You're betrothed? To HIM?"
+“So,” the knight said at last, “I’ve spent three hours rescuing a lady from a spelling mistake?”
 
-"Clerical error," Wren said. "Long story."
-
-Sir Galahad sat in silence for a moment, processing this information. Then, slowly, his expression brightened.
-
-"So the dragon ISN'T villainous?"
-
-"He's a geology scholar. He's writing a dissertation on volcanic mineral deposits."
-
-"And you AREN'T being held against your will?"
-
-"I'm searching for beetles. Voluntarily."
-
-"And the whole situation is just... paperwork?"
+“Filing mistake,” Wren corrected.
 
 "Essentially."
 

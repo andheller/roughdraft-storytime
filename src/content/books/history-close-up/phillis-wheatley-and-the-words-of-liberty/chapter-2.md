@@ -14,11 +14,9 @@ One of her earliest published poems, written on the death of the preacher George
 
 Recognition, however, did not erase prejudice. On the contrary, wider fame brought wider disbelief.
 
-In 1772, as a collection of her poems prepared for publication, Phillis had to endure one of the most revealing ordeals in early American literary history. A group of prominent Boston men examined her to determine whether she had really written the poems attributed to her. Their attestation, later printed in her book, stated that they believed the poems were indeed her work.
+In 1772 a group of prominent Boston men signed a statement saying they believed Phillis had written her poems. The statement was printed in her book. Accounts often describe a room full of men questioning her, but the document cannot tell us just how the meeting unfolded.
 
-The document is valuable and humiliating at the same time.
-
-It is valuable because it helped her book reach publication. It is humiliating because it shows what kind of proof a Black poet needed simply to be believed. White authors were not typically summoned before a panel to establish that they possessed minds. Phillis was.
+Imagine having to put other people’s signatures inside your book before anyone would believe the name on the cover.
 
 Her book, *Poems on Various Subjects, Religious and Moral*, was published in London in 1773. This too matters. London, not Boston, offered the practical path to publication. The transatlantic world that enslaved Phillis also carried her words outward into print. The book made her one of the earliest published poets of African descent in the English-speaking world and certainly the most famous in British North America at the time.
 

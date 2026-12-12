@@ -1,16 +1,6 @@
 # The Journey
 
-I should tell you something important: this chapter took the longest to reconstruct.
-
-The sources become fragmentary here—scattered notes, half-finished journal entries, one truly unhelpful map that appears to have been drawn by a child (or possibly an adult with no artistic ability). What follows is my best attempt at piecing together events that even the participants themselves seem to have found confusing.
-
-What I know for certain: Rosalind and Edmund both attempted to access their kingdoms' Royal Vaults. Both failed. Both decided to try something more drastic.
-
-What I am less certain about: almost everything else.
-
-Let's begin.
-
----
+I have two maps of the royal vaults. One shows a staircase where the other shows a fish. Let’s go with the staircase.
 
 Rosalind's attempt to enter the Easthollow Royal Vault lasted exactly fourteen minutes.
 

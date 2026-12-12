@@ -8,7 +8,7 @@ British commanders in the South understood that enslaved people carried informat
 
 That was the opening James exploited.
 
-Sources suggest that he first gained access in connection with the forces of Benedict Arnold. Arnold's name still carries a special bitterness in American memory because he had once fought for the patriot cause with energy and skill before turning against it. In Virginia, Arnold led destructive raids meant to weaken American resistance and damage the colony's ability to support the war. For Lafayette and the Americans shadowing him, intelligence about Arnold's movements mattered constantly.
+The American Battlefield Trust recounts James’s work around Benedict Arnold. The exact sequence of his assignments is harder to establish. Arnold's name still carries a special bitterness in American memory because he had once fought for the patriot cause with energy and skill before turning against it. In Virginia, Arnold led destructive raids meant to weaken American resistance and damage the colony's ability to support the war. For Lafayette and the Americans shadowing him, intelligence about Arnold's movements mattered constantly.
 
 James moved near that world, observing and listening.
 

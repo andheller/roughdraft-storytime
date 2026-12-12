@@ -30,6 +30,8 @@ The machine seemed to take that personally and sped up.
 
 Letters shot from the side chute. Postcards fanned across the lobby. One birthday card landed in the pickle jar donation box. Another dropped into Papa's snack basket and was nearly celebrated before anyone noticed it belonged to Mr. Mole.
 
+Tony bent to rescue the birthday card. The blue star slid from his hat, bounced once on the belt and disappeared.
+
 Then the main belt caught a breeze from the open door.
 
 Every loose envelope rose into the air at once. They spun above the post office like a paper flock — slow and calm and completely wrong.

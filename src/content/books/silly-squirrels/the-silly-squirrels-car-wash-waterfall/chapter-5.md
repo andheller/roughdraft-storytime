@@ -15,7 +15,7 @@ The water flowed away properly.
 The bubbles stayed inside the wash lane.
 The fan dried wagons without launching household furniture into local government.
 
-Tony brought his cart through once more.
+Tony brought the second cart through.
 It rolled out clean and steady.
 Mrs. Hedgehog washed her garden cart with no skating at all.
 Papa even got permission to wash the snack wagon, which he described as "an emotional victory."
@@ -34,10 +34,10 @@ Papa straightened the towel stack. "And chairs should be cleaned the old-fashion
 
 Nobody said what the old-fashioned way was. They simply agreed it involved fewer launch angles.
 
-When the stars came out, the family stood beside the much calmer Wash-O-Rama and watched the creek sparkle in the dark.
-The machine no longer looked like a wild idea. It looked useful.
-Still ridiculous.
-Still a little over-decorated.
-But useful.
+Tony hurried back from the nursery school.
 
-And for Nutville, that was exactly the right amount of improvement.
+“Right wagon?” Mama asked.
+
+“Right books,” he said. “And one small boy who’s very disappointed he didn’t get to see a set of false teeth.”
+
+He opened his mailbag. “So I’ve booked the dentist to read next Thursday.”

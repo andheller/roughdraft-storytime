@@ -32,7 +32,9 @@ Yet his government was not a free republic in the spirit many revolutionaries ha
 
 In war he still looked unstoppable. In 1800 he crossed the Alps and defeated Austrian forces at Marengo, restoring French dominance in Italy. The image of Napoleon leading armies over mountains became part of his legend. So did the idea that he could recover from danger with one sudden blow.
 
-By 1802 he was made First Consul for life. By 1804 he had gone further still.
+Across the Atlantic the question of freedom was personal. France had abolished slavery in its colonies in 1794. In 1802 Napoleon’s government restored it in Guadeloupe. In Saint-Domingue, people who had fought for their freedom resisted French rule. Their victory made Haiti an independent country in 1804. The empire that looked so strong on a map of Europe looked very different from the Caribbean.
+
+By 1802 Napoleon had been made First Consul for life. By 1804 he had gone further still.
 
 He crowned himself Emperor of the French.
 

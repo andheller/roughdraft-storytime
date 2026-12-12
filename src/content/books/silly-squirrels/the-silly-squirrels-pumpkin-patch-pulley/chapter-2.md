@@ -1,17 +1,8 @@
 # Chapter 2: A Faster Way to Haul
 
-By midday the Gourd Glider stretched across half of Nutville.
+By the time the shadows reached the road the Gourd Glider stretched across half of Nutville.
 
-At the pumpkin patch, a loading platform stood beside the vines.
-At the market square, an unloading ramp waited near the fountain.
-Between them ran the thick cable, humming lightly in the wind and making several respectable citizens wonder whether society had gone too far.
-
-Nutty thought it was beautiful.
-
-The carrier itself was a wooden cradle with side rails, rope slings, and a brake handle painted bright red.
-Papa had insisted on the brake handle.
-Grandma had insisted on a second brake handle.
-Mama had insisted on a bell so pumpkins would arrive with proper warning.
+At one end, the vines. At the other, the fountain. Between the two, a bell that Papa had already been asked to stop ringing.
 
 Mrs. Hedgehog read the instructions nailed to the post.
 "One pumpkin at a time. No passengers. No stacking. No heroic experiments."

@@ -682,6 +682,8 @@ async function buildContentGraph() {
 			chapter.minutes = minutes(count);
 			words += count;
 		}
+		const guidePath = path.join(storyDirectory, 'guide.json');
+		const guide = (await pathExists(guidePath)) ? await readJson(guidePath) : undefined;
 		const assets = await loadAssets(storyDirectory);
 		const audio = audioManifestMap.get(`${seriesId}/${storyId}`) || null;
 
@@ -694,6 +696,7 @@ async function buildContentGraph() {
 			title,
 			author: storyData.author || 'Roughdraft Stories',
 			description,
+			guide,
 			minutes: minutes(words),
 			ageRange: storyData.ageRange || null,
 			genre: storyData.genre || null,

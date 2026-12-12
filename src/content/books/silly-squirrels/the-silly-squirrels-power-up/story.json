@@ -1,13 +1,34 @@
 {
-  "title": "The Silly Squirrels Power Up",
-  "author": "Roughdraft Stories",
-  "description": "When the Nutwobbles find a rusty old steam engine in the abandoned mill, Nutty becomes determined to make it work. One thing leads to another, and soon they are building rockets. Mrs. Oakley's garden will never be the same.",
-  "ageRange": "6-9",
-  "genre": "Comedy",
-  "tags": ["comedy", "steam", "science", "pressure", "rockets", "newton", "family", "invention"],
-  "chapters": [
-    { "id": 1, "title": "The Rusty Discovery", "file": "chapter-1.md" },
-    { "id": 2, "title": "Making Water Angry", "file": "chapter-2.md" },
-    { "id": 3, "title": "The Rocket Problem", "file": "chapter-3.md" }
-  ]
+	"title": "The Silly Squirrels Power Up",
+	"author": "Roughdraft Stories",
+	"description": "When the Nutwobbles bring a rusty mill engine back to life, thirty-six tiny workers turn up for a shift that stopped years ago at a quarter to two.",
+	"ageRange": "6-9",
+	"genre": "Comedy",
+	"tags": [
+		"comedy",
+		"steam",
+		"science",
+		"pressure",
+		"mill",
+		"mice",
+		"family",
+		"invention"
+	],
+	"chapters": [
+		{
+			"id": 1,
+			"title": "The Rusty Discovery",
+			"file": "chapter-1.md"
+		},
+		{
+			"id": 2,
+			"title": "Making Water Angry",
+			"file": "chapter-2.md"
+		},
+		{
+			"id": 3,
+			"title": "The Night Shift",
+			"file": "chapter-3.md"
+		}
+	]
 }

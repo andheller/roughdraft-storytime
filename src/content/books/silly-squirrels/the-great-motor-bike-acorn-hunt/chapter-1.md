@@ -14,7 +14,7 @@ Tomorrow was the Spring Fling. At noon the mayor would raise the Golden Acorn ab
 
 “Who saw it last?” Mama asked.
 
-“The polishing crew came this morning. By lunch it was gone. And I’ve still got a cake to fetch, a bunch of weather balloons stuck out at Maple Marsh and a banner tied in knots on the clock tower.”
+“It was there when I delivered the lunch rolls. By teatime it was gone. And I’ve still got a cake to fetch, a bunch of weather balloons stuck out at Maple Marsh and a banner tied in knots on the clock tower.”
 
 From under a dust sheet came a small, hopeful toot.
 
