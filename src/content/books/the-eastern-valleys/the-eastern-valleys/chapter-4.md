@@ -80,27 +80,9 @@ Oliver tried to see it. Right now there was just grass and dirt and sky. But Pap
 
 ---
 
-That afternoon, Papa showed Oliver how to set a proper stake.
+“Get this corner wrong,” Papa said, “and by the time we get to the kitchen, your bed could be in the river.”
 
-"The survey stakes are just markers," Papa explained. "They tell you where the boundaries are. Building stakes are different. They tell you exactly where every wall will go. They have to be precise."
-
-He handed Oliver a heavy wooden stake, sharpened to a point at one end. It was heavier than it looked.
-
-"The corner stakes are the most important," Papa said. "Everything else is measured from them. If the corners are wrong, the whole house will be wrong."
-
-Marchman had already dug the first hole—a narrow shaft about half a meter deep, punched straight down through the grass and into the brown soil beneath. Papa set the stake in the hole and held it steady.
-
-"Check that it's straight," he told Oliver.
-
-Oliver stepped back and looked. The stake tilted slightly to the left. He told Papa, and Papa adjusted it.
-
-"Now check from the other direction."
-
-Oliver walked around to the other side. Straight. He nodded.
-
-"Good. Now we pack the soil around it."
-
-They worked together, filling the hole with dirt and tamping it down tight. When they finished, the stake stood solid and true, marking the spot where the northeast corner of their house would be.
+Oliver held the first stake while Papa packed the soil. He checked it from both sides. Straight.
 
 Papa looked at Oliver. "Want to do the next one yourself?"
 

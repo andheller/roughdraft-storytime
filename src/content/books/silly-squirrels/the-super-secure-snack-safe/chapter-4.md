@@ -71,31 +71,7 @@ He smiled in his sleep and whispered, "Maximum snacks."
 
 The safe went wild.
 
-"MASTER COMMAND CONFIRMED!" it shouted.
-
-Every lock popped.
-
-The warning lights spun.
-
-The bells clanged.
-
-The flour cannon fired.
-
-The confetti launcher exploded.
-
-The emergency trumpet blared a note so heroic that it sounded like a parade had fallen down the stairs.
-
-And the conveyor belt began flinging snacks in every direction.
-
-Crackers flew across the workshop like tiny crunchy frisbees.
-
-Pretzels rained from the rafters.
-
-A whole shower of cinnamon acorns poured through the speaking tube and bounced off the floor like spicy little marbles.
-
-"TAKE COVER!" yelled Mama, diving behind a barrel.
-
-"THIS IS ALREADY COVERED IN FLOUR!" yelled Tony from under the clue table.
+Bells rang, a trumpet blared and every snack in the safe flew into the square in a great white cloud of flour.
 
 Mayor Buttersworth tried to command the situation and was immediately hit in the forehead by a very enthusiastic cheese cracker.
 
@@ -107,51 +83,7 @@ Mr. Mole looked up from his tunnel and said, "If this is another innovation, I o
 
 Three raccoons in the square looked around in amazement as cookies began falling from the sky.
 
-Inside the workshop, Nutty lunged for the emergency lever.
-
-The lever snapped off in his paw.
-
-"That feels bad," he said.
-
-"Try the shutdown switch!" cried Mama.
-
-"There are six shutdown switches!"
-
-"WHY?"
-
-"REDUNDANCY!"
-
-Papa stood up.
-
-Still asleep.
-
-Still holding a sandwich.
-
-Still being pelted by his own snacks.
-
-He began sleepwalking toward the safe in slow, determined steps.
-
-The spaghetti lasers glowed.
-
-Everyone held their breath.
-
-Papa walked straight through them.
-
-Nothing happened.
-
-Nutty slapped both paws to his forehead. "I left the family setting on!"
-
-"There is a family setting?" Tony shouted.
-
-"Of course!"
-
-"What does it do?"
-
-"Mostly betrayal!"
-
-Papa reached the open safe, hugged it gently, and said, "You understand me."
-
-The safe answered in a warm, proud voice, "YOU ARE WELCOME, SUPREME COMMANDER."
+The switch was somewhere behind the spaghetti.
 
 Grandma stood up at last.
 
@@ -169,25 +101,7 @@ Then she sighed and said, "Children, move."
 
 Everybody moved.
 
-Grandma stepped calmly through the chaos and reached into her apron.
-
-Out came the tiny stick of dynamite from the first day.
-
-Nutty made a strangled squeak. "Grandma."
-
-"Relax," Grandma said. "This is a polite amount."
-
-She lit the fuse with a match, set the tiny stick beside a jammed panel on the back of the safe, and stepped away.
-
-There was a small, tidy:
-
-**POOF!**
-
-A puff of soot rose into the air.
-
-The jammed panel popped loose and landed neatly at Tony's feet.
-
-Grandma nodded once, satisfied, and reached behind the safe.
+Grandma opened the little inspection flap at the back.
 
 There she found a small metal panel labeled:
 

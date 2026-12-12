@@ -11,27 +11,7 @@
 
 The next morning, Papa wanted one cracker.
 
-Just one.
-
-Not a whole snack.
-
-Not an emergency ration.
-
-Just one small crunchy friend to go with his tea.
-
-Twenty-three minutes later, he was still on Security Step Nine.
-
-"State your purpose," boomed the safe.
-
-"I would like a cracker," Papa said through clenched teeth.
-
-"STATE YOUR PURPOSE WITH MORE CONFIDENCE."
-
-Papa puffed up his chest. "I WOULD LIKE A CRACKER!"
-
-"SUSPICIOUSLY LOUD. PROCEED TO SECURITY QUESTION."
-
-The whole family gathered around.
+The safe wanted an interview.
 
 "Security question one," said the safe. "Name your first imaginary squirrel."
 
@@ -113,21 +93,7 @@ The next day it was half the cinnamon acorns.
 
 On Thursday, an entire emergency cookie roll vanished, leaving behind nothing but three crumbs and what looked like a very sleepy smudge.
 
-Papa clutched the safe with both paws. "This is impossible."
-
-Nutty nodded grimly. "Agreed. The safe is too secure for ordinary theft."
-
-"Which means," Mama said, leaning forward, "we are dealing with an EXTRA-ordinary thief."
-
-Papa gasped. "A master criminal."
-
-Tony lowered his voice. "A phantom snack bandit."
-
-Mayor Buttersworth put on sunglasses indoors. "A criminal genius."
-
-Grandma, who was eating peanuts in the corner, said, "Or one of you is still being silly."
-
-Nobody listened because the mystery had become too exciting.
+Grandma inspected the smudge. "Does your thief snore?"
 
 Nutty pulled down the workshop map of Nutville and pinned a large note to the middle:
 
@@ -145,45 +111,7 @@ He listed the clues:
 - A delivery slip under the workbench
 - Cocoa pawprints near the rafters
 
-Papa lifted a paw. "That last clue feels personal."
-
-Nutty circled it anyway.
-
-"Hold on," said Tony. "Why is there a delivery slip on the suspect board?"
-
-"Because it says you were here at six-oh-three yesterday morning," Nutty replied.
-
-Tony threw up his paws. "I was delivering investigation muffins. Papa ordered them labeled `for morale.`"
-
-Mayor Buttersworth peered at the board. "And why is there blue fuzz?"
-
-Everyone looked at his sash.
-
-"This is ceremonial blue," the mayor said quickly. "Completely different from suspicious blue."
-
-Mama lifted both paws. Cocoa dust puffed into the air.
-
-"And before anyone asks," she said, "yes, I did run along the rafters this morning. The lasers looked lonely."
-
-Mrs. Hedgehog wrote on her clipboard for a long moment.
-
-"Conclusion?" Nutty asked.
-
-"Annoyingly," she said, "all of you remain excellent suspects."
-
-For the next hour Nutty conducted official interviews.
-
-Tony admitted he had come by at dawn three times that week with deliveries and once with muffins.
-
-Mayor Buttersworth admitted he had tried the dial "only a little" because he wanted to know whether the future acorn bank would feel official enough.
-
-Mama admitted she had deliberately set off two alarms and "possibly one decorative whistle" while testing the spaghetti beams.
-
-Each explanation made sense.
-
-Each explanation also sounded terrible.
-
-The mystery grew boots and started tap-dancing.
+“A stakeout,” said Tony. “I’ll bring sandwiches.”
 
 By sunset, the investigation was in full swing.
 
@@ -210,12 +138,6 @@ The bells were still.
 The spaghetti lasers glowed softly.
 
 Then, from the far corner of the room, came a sound.
-
-Not a footstep.
-
-Not a creak.
-
-Not a whisper.
 
 A snore.
 

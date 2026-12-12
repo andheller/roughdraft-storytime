@@ -1,20 +1,8 @@
 # Chapter 2: Machines Before Morning
 
-The mill woke early. So did the checklist.
+That evening Mama rolled Lightning out of the mill. Papa tested Cloud’s brakes. Nutty tried the horn on his Acorn Blaster. Twice. A third time in case the first two had been a coincidence.
 
-Frames first: compact, straight, no wobble. Axles next. Bearings that rolled without complaint. Brakes that did their single job every single time.
-
-Nutty worked the chalkboard like a conductor. “Two turns on each caliper. Test. Then two more if needed.”
-
-Mama tightened cables and tested levers with neat, economical squeezes. “Clean pull. No chatter.”
-
-Papa set out the bowls—three metal domes that, after a bit of careful padding and a lot of measuring, qualified as helmets. He gave them the gentle bonk test. “Approved.”
-
-They named the bikes only after the parts agreed with one another:
-
-- Lightning: a slim frame with a low handlebar and a sensible appetite for corners.
-- Cloud: a steady cruiser with a wide seat, a front basket, and storage that would make any picnic nod.
-- Acorn Blaster: shorter wheelbase, light and responsive, horn tuned to a polite chirp.
+“Working,” said a voice from a nest in the rafters. “Thank you.”
 
 Brackets went on for the cake box. Hooks for the balloon strings. A padded cradle for an acorn that should never rattle.
 
@@ -40,7 +28,6 @@ Nutty chalked the route on the inside of his helmet: Walnut Way for the cake, Ma
 
 “When the marsh wind is still,” Papa added.
 
-Nutty set the walnut on the bench like a tiny clock on a dock. “When the chalkboard calls time.”
+Nutty tucked the envelope into his pocket. “When the chalkboard calls time.”
 
 They turned off the mill lights. In the quiet, the bikes clicked softly as warm metal cooled. It sounded like preparation finishing its last sentence.
-

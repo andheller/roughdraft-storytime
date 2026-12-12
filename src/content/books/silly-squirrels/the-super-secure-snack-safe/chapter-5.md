@@ -64,87 +64,19 @@ Nutty read aloud:
 - `family override`
 - `tiny overnight cracker help for Papa maybe`
 
-Mama clapped both paws over her mouth.
-
-"I thought I was ignoring that last suggestion," Nutty said. "Apparently I was engineering it."
-
-Papa studied the list and winced.
-
-"In fairness," he said, "I may have requested several convenience features while hungry."
-
-"Several?" said Mama.
-
-"A modest number," Papa replied. "Somewhere between three and eleven."
-
-"You asked for an overnight cracker setting?" Tony said.
-
-Papa looked offended. "A tiny one. For emergencies. I did not ask it to achieve sentience and fire pretzels at the mayor."
-
-Grandma tapped the safe. "And your seventeen security steps did exactly what overcomplicated security always does."
-
-"What's that?" Nutty asked.
-
-"It made the machine so busy protecting the snacks from everyone else that it forgot to protect the town from itself."
-
-Nutty stared at the floorboards.
-
-He hated it when Grandma was exactly right because she was always exactly right in such a calm voice.
+“Oh,” said Nutty. “I thought I’d crossed that last one out.”
 
 "So what do we do now?" Papa asked. "I still want my snacks safe."
 
 Grandma reached into her bag and set a plain wooden box on the table.
 
-It had one sturdy lid.
-
-One lock.
-
-And one key.
-
-That was all.
-
-"This," she said, "is a snack box."
-
-Everyone looked at it.
-
-"That's it?" said Nutty.
-
-"That's it."
-
-"No horn?" Mama asked.
-
-"No horn."
-
-"No flour cannon?" Tony asked hopefully.
-
-"No flour cannon."
-
-"No goose question?" said Papa.
-
-"Absolutely no goose question."
+One lid. One lock. One key.
 
 Papa considered the box with deep suspicion. "How will it know I am important?"
 
 Grandma patted his shoulder. "It won't. That is part of its charm."
 
-For one long second, nobody said anything.
-
-Then Nutty started to laugh.
-
-Not a tiny laugh.
-
-A real laugh.
-
-The kind that begins in your belly and bounces out before pride can stop it.
-
-"We built a snack safe so secure it launched pretzels at the mayor," he said.
-
-Mama snorted. "And interrogated Tony about socks."
-
-"And called me crumb-fingers," Papa said, offended all over again.
-
-Soon the whole workshop was roaring with laughter.
-
-Even Mrs. Hedgehog smiled, though only with the left side of her face because that was apparently how she did wild joy.
+Nutty started to laugh. Papa lasted three seconds longer.
 
 Nutty wiped his eyes. "So the good news is, we did build a machine that can guard something."
 
@@ -164,25 +96,7 @@ They rolled it to the town square, polished off the flour, and painted new words
 
 **NUTVILLE'S SUPER SECURE ACORN BANK**
 
-The speaking tube still worked, so Nutty re-tuned the voice box.
-
-Now, whenever someone dropped in a savings acorn, a rainy-day acorn, or a whole jar for the winter-help fund, the safe cheerfully announced:
-
-"ACORN SAFELY BANKED. NO EXPLOSION DETECTED."
-
-The town loved it.
-
-Mrs. Hedgehog kept the ledger.
-
-Mayor Buttersworth practiced saying "municipal acorn reserves" in a very deep official voice.
-
-Papa loved the new snack box too, although he tried very hard not to show it.
-
-It opened quickly.
-
-It closed quietly.
-
-And best of all, it did not throw crackers at anybody.
+Papa went home with the wooden box.
 
 At dinner that night, he locked away a fresh batch of emergency cookies and slipped the key into his vest pocket.
 

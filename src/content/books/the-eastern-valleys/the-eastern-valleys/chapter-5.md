@@ -1,50 +1,10 @@
 # The House Rises
 
-Digging the foundation took three days.
-
-The ground on the ridge was harder than Papa expected. Rocks lay just beneath the surface, some of them as big as Oliver's head. Marchman dug with a heavy shovel, his four arms working in steady rhythm, while Papa and Oliver hauled the dirt away in buckets.
-
-It was hard work. Harder than anything Oliver had ever done. By the end of each day, his shoulders burned and his hands were blistered. He fell asleep the moment he lay down and woke feeling like he had never rested at all.
-
-But every morning, when he climbed out of the crawler and looked at the rectangular trench carved into the ridge, he felt something that was stronger than tiredness. Pride, maybe. Or satisfaction. The feeling of watching something grow from nothing.
-
-On the third day, they finished.
-
-Papa stood at the edge of the trench, looking down at the flat packed earth at the bottom. The foundation was thirty centimeters deep, perfectly level, with drainage channels cut at each corner to carry water away from the house.
-
-"Not bad," Papa said. "Not bad at all."
+On the third evening of digging, Oliver fell asleep at supper with his hand still wrapped around his spoon. Marchman carried him to bed. By morning the trench was ready.
 
 ---
 
-The wall panels came out of the crawler in flat stacks.
-
-They were made of a special material—printed in factories in the city, designed to lock together like puzzle pieces. Each panel was light enough for two people to carry, but strong enough to stop wind and rain and keep heat inside.
-
-"The settlers a hundred years ago had to cut trees and build from wood," Papa said, laying out the panels in order. "We're lucky. These panels will last longer than wood, and they go up faster."
-
-Mama read the instructions while Papa and Marchman assembled. Oliver's job was to hold panels steady while Papa secured the connectors. Thea's job was to hand tools to whoever needed them and stay out of the way.
-
-The first wall went up before noon.
-
-Oliver stood back and looked at it. It was strange—just one wall, standing alone on the ridge, held up by temporary braces. It didn't look like much. But it was the beginning.
-
-"Three more to go," Papa said. "Let's keep moving."
-
----
-
-The walls grew faster than Oliver expected.
-
-Once they understood the system—how the panels locked together, which connectors went where, what order to do things in—they fell into a rhythm. Papa directed. Marchman lifted. Mama and Penny fitted the smaller pieces. Oliver held things steady and watched and learned.
-
-By the end of the second day of wall-building, all four walls were up.
-
-They weren't finished yet—there were no windows, no doors, no roof—but the shape of the house was there. Oliver could walk inside and stand in what would become the kitchen, the main room, the bedrooms. He could see where the windows would go, where the door would open.
-
-"It's starting to look like something," Mama said that evening.
-
-Papa put his arm around her. "It's starting to look like home."
-
----
+The walls came flat in the crawler, like the pieces of Oliver’s model kit. Thea passed the tools. Oliver steadied each panel until he felt it click against the next. By the second evening the wind, which had been with them every minute since they arrived, was suddenly outside.
 
 The windows came next.
 
@@ -54,25 +14,15 @@ They were made of a clear material that was stronger than glass, built to withst
 
 Oliver worked on the window in what would be his and Thea's room. He thought about all the mornings he would look out this window, all the nights he would see the stars through it. He made sure the seals were perfect.
 
-The door was simpler—a solid panel that swung on hinges, with a latch that locked from inside. Papa hung it himself, adjusting the hinges until it opened and closed smoothly.
+Papa hung the door. Oliver opened it, stepped through and shut it again.
 
-"Try it," he told Oliver.
+Inside.
 
-Oliver pushed the door open. He stepped through. He was inside the house. Then he stepped back out. He was outside.
-
-Such a simple thing. But it meant something, having a door. Having an inside and an outside. Having a place that was theirs and a way to close it off from the rest of the world.
+He did it twice more.
 
 ---
 
-The roof was the hardest part.
-
-The panels had to be lifted high and held in place while the connectors were secured. Even Marchman couldn't do it alone. Everyone worked together—Marchman holding the heavy end, Papa and Mama guiding the lighter end, Oliver standing on a ladder to secure the connectors, Penny calling out adjustments.
-
-It was slow work. The sun beat down on them. Oliver's arms shook from holding his position on the ladder. Twice they had to stop and start over because a panel wasn't aligned right.
-
-But finally, finally, the last panel clicked into place.
-
-They had a roof.
+The roof took all four of Marchman’s arms and every hour of daylight they had left.
 
 Oliver climbed down from the ladder and stood back to look. The house stood on the ridge, solid and complete—walls, windows, door, roof. It was real. It was there.
 

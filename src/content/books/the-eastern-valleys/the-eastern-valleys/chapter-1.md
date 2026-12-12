@@ -29,7 +29,7 @@ Oliver tried to imagine it. Their apartment had three rooms—a kitchen, a bedro
 
 Papa looked at Mama. Mama looked back at him. Something passed between them that Oliver didn't quite understand—something about being scared and excited at the same time.
 
-"Soon," Papa said. "Before the planting season starts. We'll need time to build."
+"Soon," Papa said. "The beans have to be in the ground before the cold comes back. Every day we spend on the road is a day they won’t have to grow."
 
 ---
 

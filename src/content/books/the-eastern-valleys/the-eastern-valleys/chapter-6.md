@@ -1,56 +1,18 @@
 # First Planting
 
-"Before we plant anything," Mama said, "we need to understand the soil."
+The day before planting Mama stopped Oliver with a fistful of beans halfway to the ground.
 
-Oliver followed her to the plot they had marked out behind the house. It was a large rectangle—twenty meters by thirty meters—cleared of grass and waiting to become a garden. Papa and Marchman had spent two days removing rocks and breaking up the hard-packed earth. Now the ground was soft and brown and ready.
+“Ask the soil first.”
 
-But ready for what?
+They spent the morning taking samples. The sandy end of the garden would suit carrots. The rich dark strip along the grass was for tomatoes. Mama saved the poorest patch for the beans.
 
-"Soil isn't just dirt," Mama explained, kneeling at the edge of the plot. "It's alive. Billions of tiny organisms live in every handful, breaking down dead plants and turning them into nutrients. When the soil is healthy, plants grow strong. When it's sick, nothing grows well."
-
-She scooped up a handful of earth and let it fall through her fingers.
-
-"This soil has been treated by the terraforming crews. They added bacteria and fungi to help plants grow. But every piece of land is different. We need to test it, understand it, learn what it needs."
-
----
-
-Penny brought out the soil testing kit.
-
-It was a small device about the size of Oliver's hand, with a sharp probe that went into the ground and a screen that showed numbers. Mama showed Oliver how to use it—push the probe in, wait for the beep, read the results.
-
-"What do the numbers mean?" Oliver asked.
-
-"This one is pH—how acidic or alkaline the soil is. Most vegetables like it between six and seven. This soil is six point four. Good."
-
-She pointed to another number.
-
-"This is nitrogen. Plants need nitrogen to grow leaves. This number should be higher. We'll need to add compost or fertilizer."
-
-"Where do we get compost?"
-
-"We make it. All the plant waste—food scraps, dead leaves, anything organic—goes into a pile. Over time, it breaks down into rich soil that we can add to the garden."
-
-Oliver wrote the numbers in his notebook. pH 6.4. Nitrogen: low. He wasn't sure what all of it meant yet, but he wanted to remember.
-
----
-
-They tested the soil in different parts of the plot.
-
-Some areas were better than others. The south side had more nutrients; the north side was sandier and drained faster. Near the edge where the grass used to grow, the soil was darker and richer.
-
-"This tells us where to plant different things," Mama said. "Tomatoes like rich soil. Carrots prefer sandy soil because it's easier for their roots to push through. Beans actually add nitrogen to the soil, so we can plant them in the low-nitrogen areas."
-
-Oliver had never thought about gardening this way. In the city, if you wanted vegetables, you went to the market. The food appeared on shelves, clean and packaged, and you didn't have to think about where it came from.
-
-Out here, every vegetable came from the ground, grown by your own hands. And that meant understanding what the ground needed.
+“They’ll leave it better than they found it,” she said.
 
 ---
 
 Penny showed Oliver how to read the soil sensors.
 
-They were small stakes that stayed in the ground, monitoring conditions constantly and sending data to a tablet. Temperature. Moisture. Nutrient levels. Everything the plants needed, measured every hour.
-
-"Watch the patterns," Penny said, showing him a graph on the tablet. "See how the moisture drops during the day and rises at night? That's because water evaporates when the sun is out. The plants need consistent moisture, so we water in the morning and evening when evaporation is lowest."
+Each stake sent a fresh reading to her tablet every hour. Penny showed him how to spot the thirsty beds.
 
 "How do you know all this?"
 

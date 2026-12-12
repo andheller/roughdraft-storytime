@@ -101,8 +101,19 @@
 				</p>
 			</div>
 
+			{#if story.position}
+				<nav aria-label="Series reading order" class="mb-4 flex flex-wrap gap-3 text-sm">
+					{#if story.previousKey}<a href={'/' + story.previousKey}>← Previous book</a>{/if}
+					<strong>{story.seriesTitle} · Book {story.position}</strong>
+					{#if story.nextKey}<a href={'/' + story.nextKey}>Next book →</a>{/if}
+				</nav>
+			{/if}
 			<!-- Metadata pills -->
 			<div class="story-metadata mb-6 flex flex-wrap gap-2">
+				<span
+					class="rounded-full border border-stone-200 px-3 py-1.5 text-sm font-medium dark:border-stone-700"
+					>Ages {story.ageRange}</span
+				>
 				<span
 					class="rounded-full border border-stone-200 px-3 py-1.5 text-sm font-medium text-stone-600 tabular-nums dark:border-stone-700 dark:text-stone-400"
 				>

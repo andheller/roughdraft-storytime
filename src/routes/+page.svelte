@@ -15,6 +15,8 @@
 	const bookList = getBookshelfBooks();
 	const filterDefinitions = [
 		{ id: 'all', label: 'All Stories', description: 'Everything on the shelf' },
+		{ id: 'start', label: 'Start Here', description: 'Ten favorites for new readers' },
+		{ id: 'curious', label: 'Curious Kids', description: 'Explore a real-world question' },
 		{ id: 'audio', label: 'Read + Listen', description: 'Stories with audio' },
 		{ id: 'silly', label: 'Silly', description: 'Maximum squirrel energy' },
 		{ id: 'history', label: 'History', description: 'Past worlds and real events' },
@@ -23,13 +25,31 @@
 		{ id: 'standalone', label: 'Standalone', description: 'Single-book stories' }
 	];
 	const FEATURED_BOOK_KEYS = [
-		'dust-calloway-and-the-sky-coach-robbers/dust-calloway-and-the-sky-coach-robbers',
-		'the-delivery-drone-that-wouldnt-leave/the-delivery-drone-that-wouldnt-leave',
+		'the-lost-things-rescue-service/the-lost-things-rescue-service',
 		'the-dragon-who-breathed-bubbles/the-dragon-who-breathed-bubbles',
-		'silly-squirrels/the-silly-squirrels-pizza-jetpack-delivery'
+		'mrs-webster-takes-everything-literally/mrs-webster-takes-everything-literally',
+		'dust-calloway-and-the-sky-coach-robbers/dust-calloway-and-the-sky-coach-robbers',
+		'the-wrong-pet-club/the-wrong-pet-club',
+		'the-friend-in-the-frame/the-friend-in-the-frame',
+		'silly-squirrels/the-silly-squirrels-pancake-parade',
+		'history-close-up/henry-knox-and-the-winter-guns'
+	];
+	const starterKeys = [
+		'the-lost-things-rescue-service/the-lost-things-rescue-service',
+		'the-dragon-who-breathed-bubbles/the-dragon-who-breathed-bubbles',
+		'the-wrong-pet-club/the-wrong-pet-club',
+		'the-friend-in-the-frame/the-friend-in-the-frame',
+		'the-delivery-drone-that-wouldnt-leave/the-delivery-drone-that-wouldnt-leave',
+		'downriver/downriver',
+		'mrs-webster-takes-everything-literally/mrs-webster-takes-everything-literally',
+		'dust-calloway-and-the-sky-coach-robbers/dust-calloway-and-the-sky-coach-robbers',
+		'field-day-fiasco/field-day-fiasco',
+		'someone-should-have-told-me/someone-should-have-told-me'
 	];
 	const FILTER_EMOJI = {
 		all: '📚',
+		start: '⭐',
+		curious: '🔎',
 		audio: '♪',
 		silly: '🐿️',
 		history: '🏛️',
@@ -432,6 +452,8 @@
 		}
 	};
 
+	let ages = $state('');
+	let duration = $state('');
 	let activeFilter = $state('all');
 	let searchQuery = $state('');
 	let currentPage = $state(1);
@@ -513,7 +535,7 @@
 	});
 
 	$effect(() => {
-		const resultKey = `${activeFilter}|${searchQuery.trim().toLowerCase()}`;
+		const resultKey = `${ages}|${duration}|${activeFilter}|${searchQuery.trim().toLowerCase()}`;
 		if (resultKey === previousResultKey) return;
 
 		previousResultKey = resultKey;
@@ -676,11 +698,16 @@
 	}
 
 	function filterMatches(book, filterId) {
+		if (book.seriesId === 'curious-kids') return filterId === 'curious';
 		switch (filterId) {
+			case 'curious':
+				return false;
+			case 'start':
+				return starterKeys.includes(getBookKey(book));
 			case 'audio':
 				return book.hasAudio;
 			case 'silly':
-				return matchesBook(book, ['silly', 'squirrel', 'nutville']);
+				return book.seriesId === 'silly-squirrels';
 			case 'history':
 				return (
 					book.seriesId === 'history-close-up' ||
@@ -720,9 +747,36 @@
 		);
 	});
 
-	const filteredBookList = $derived(
-		bookList.filter((book) => filterMatches(book, activeFilter) && searchMatches(book, searchQuery))
-	);
+	function fitsTime({ minutes }) {
+		switch (duration) {
+			case 'short':
+				return minutes < 5;
+			case 'quick':
+				return minutes >= 5 && minutes <= 10;
+			case 'medium':
+				return minutes > 10 && minutes <= 20;
+			case 'long':
+				return minutes > 20 && minutes <= 45;
+			case 'serial':
+				return minutes > 45;
+			default:
+				return true;
+		}
+	}
+	const filteredBookList = $derived.by(() => {
+		const results = bookList.filter(
+			(book) =>
+				filterMatches(book, activeFilter) &&
+				(!ages || book.ageRange === ages) &&
+				fitsTime(book) &&
+				searchMatches(book, searchQuery)
+		);
+		if (activeFilter === 'start')
+			results.sort(
+				(a, b) => starterKeys.indexOf(getBookKey(a)) - starterKeys.indexOf(getBookKey(b))
+			);
+		return results;
+	});
 
 	const storiesPerPage = $derived(getStoriesPerPage());
 	const pageCount = $derived(Math.max(1, Math.ceil(filteredBookList.length / storiesPerPage)));
@@ -789,7 +843,7 @@
 					book
 				)}px; --book-lean: {getDisplayTilt(book)}deg;"
 				onkeydown={(e) => handleKeyDown(e, book)}
-				aria-label="Read {book.title}"
+				aria-label="Read {book.title}, ages {book.ageRange}, {book.minutes} minutes"
 			>
 				<span class="book-contact-shadow" aria-hidden="true"></span>
 				<div class="book-3d-wrapper">
@@ -855,6 +909,8 @@
 				onclick={() => {
 					activeFilter = 'all';
 					searchQuery = '';
+					ages = '';
+					duration = '';
 					currentPage = 1;
 				}}
 			>
@@ -1005,7 +1061,14 @@
 								class:active={activeFilter === filter.id}
 								aria-pressed={activeFilter === filter.id}
 								title={filter.description}
-								onclick={() => (activeFilter = filter.id)}
+								onclick={() => {
+									activeFilter = filter.id;
+									if (filter.id === 'curious') {
+										ages = '';
+										duration = '';
+										searchQuery = '';
+									}
+								}}
 							>
 								<span class="chip-emoji" aria-hidden="true">{FILTER_EMOJI[filter.id] ?? '✨'}</span>
 								<span>{filter.label}</span>
@@ -1015,6 +1078,20 @@
 					</div>
 
 					<div class="control-search-row">
+						<select class="control-input" aria-label="Recommended ages" bind:value={ages}>
+							<option value="">All ages</option>
+							{#each ['4-7', '6-9', '8-12', '10-14', '11-15'] as band}
+								<option value={band}>Ages {band.replace('-', '–')}</option>
+							{/each}
+						</select>
+						<select class="control-input" aria-label="Reading time" bind:value={duration}>
+							<option value="">Any length</option>
+							<option value="short">Under 5 min</option>
+							<option value="quick">5–10 min</option>
+							<option value="medium">11–20 min</option>
+							<option value="long">21–45 min</option>
+							<option value="serial">Multi-night · 46+ min</option>
+						</select>
 						<div class="search-box">
 							<svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
 								<circle cx="8.5" cy="8.5" r="5.75" stroke="currentColor" stroke-width="2" />
@@ -1110,6 +1187,11 @@
 											<div class="story-meta">
 												<div class="story-title-line">
 													{book.title}
+												</div>
+												<div class="text-sm font-semibold">
+													Ages {book.ageRange} · {book.minutes} min{book.position
+														? ' · Book ' + book.position
+														: ''}
 												</div>
 												<div class="story-subline">{getTableDescription(book)}</div>
 												<a
@@ -1592,9 +1674,13 @@
 		background: rgba(91, 52, 8, 0.16);
 	}
 
+	select.control-input {
+		padding: 0 1rem;
+		min-width: 0;
+	}
 	.control-search-row {
 		display: grid;
-		grid-template-columns: minmax(0, 1fr);
+		grid-template-columns: 9rem 13rem minmax(0, 1fr);
 		gap: 0.9rem;
 		align-items: center;
 	}

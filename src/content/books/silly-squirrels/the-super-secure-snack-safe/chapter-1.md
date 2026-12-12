@@ -69,13 +69,7 @@ Papa straightened. "What does 'hmph' mean?"
 
 "I would never forget a midnight snack," Papa said with deep dignity.
 
-Everyone considered this.
-
-"That," said Nutty, "is actually a very good point."
-
-He leaped onto a stump and snapped his notebook shut with a dramatic flap.
-
-"Nutville does not need more suspicion," he declared. "Nutville needs SCIENCE."
+Nutty climbed onto a stump. "We need science!"
 
 Mama grinned. "My favorite kind of sentence."
 
@@ -105,66 +99,13 @@ Mama bounced in place. "With locks!"
 
 "Absolutely not."
 
-By noon, the whole plan had grown legs, wheels, bells, and at least one unnecessary trumpet.
-
-They marched to the old mill workshop, where many of Nutville's best ideas and almost all of its worst ideas had been built.
-
-Nutty drew a huge rectangle on the chalkboard.
-
-"Behold!" he announced. "The Super Secure Snack Safe!"
-
-He added labels as he spoke:
-
-- Triple lock
-- Secret code dial
-- Tail-print scanner
-- Anti-sneak alarm
-- Crumb detector
-- Backup anti-sneak alarm
-- Extra backup anti-sneak alarm in case of sneaky confidence
-
-Papa raised a paw. "Will it hold crackers, cookies, and cinnamon acorns?"
-
-Nutty added one final note in large, serious letters:
-
-**HOLDS MANY SNACKS**
-
-"Perfect," Papa whispered.
-
-Soon the workshop was buzzing.
-
-Mama carried in an old boiler door from the mill.
-
-Tony found a heavy metal box that had once held turnips and, according to the faded label, "possibly fireworks."
-
-Mrs. Hedgehog contributed tiny brass locks sorted by shininess.
-
-Mayor Buttersworth donated a red emergency lever that nobody had asked for but everybody agreed looked important.
-
-"Excellent," the mayor said, smoothing his backward sash. "If this contraption works, perhaps Nutville can finally store the winter acorn fund somewhere safer than my desk drawer."
-
-Mrs. Hedgehog looked up from her clipboard. "The drawer labeled `Definitely Not Town Acorns`?"
-
-The mayor coughed. "Security through misdirection."
+At the old mill Nutty drew a safe on the chalkboard. The mayor contributed a trumpet. Nobody could quite remember asking him to.
 
 Grandma placed one plain iron key on the workbench.
-Then she placed beside it the tiniest stick of dynamite anybody in Nutville had ever seen.
 
-"What's that for?" Nutty asked.
+"Keep this somewhere sensible," she said.
 
-"In case your fancy nonsense doesn't work," Grandma said.
-
-"Are we putting dynamite in the snack safe?" Tony asked.
-
-"Absolutely not," Nutty said.
-
-"Good," said Tony.
-
-Grandma slipped the tiny stick back into her apron. "Suit yourselves."
-
-Nutty laughed the brave laugh of someone who has never yet been humbled by a machine he built twelve minutes ago.
-
-"Oh, Grandma," he said. "This safe is going to be so secure it won't NEED a plain old key."
+"Oh, Grandma," Nutty said. "This safe is going to be so secure it won't NEED a plain old key."
 
 Grandma folded her paws.
 

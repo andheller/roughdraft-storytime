@@ -451,6 +451,7 @@ function deriveBookshelfData(story, position) {
 		tags: story.tags,
 		hasAudio: Boolean(story.audio?.available),
 		standalone: story.standalone,
+		position: story.position,
 		leatherColor,
 		accentMetal: deriveAccentMetal(leatherColor, accentHash),
 		bandStyle: deriveBandStyle(accentHash),
@@ -739,6 +740,17 @@ async function buildContentGraph() {
 		return compareNatural(left.storyId, right.storyId);
 	});
 
+	for (const story of stories) {
+		const siblings = stories.filter((item) => item.seriesId === story.seriesId);
+		if (siblings.length < 2) {
+			story.standalone = story.seriesId !== 'curious-kids';
+			continue;
+		}
+		const index = siblings.indexOf(story);
+		story.position = index + 1;
+		story.previousKey = siblings[index - 1]?.storyKey;
+		story.nextKey = siblings[index + 1]?.storyKey;
+	}
 	const series = Array.from(
 		stories
 			.reduce((accumulator, story) => {
