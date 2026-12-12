@@ -1,4 +1,4 @@
-# Building Bottle Jetpacks
+# Three Clouds for Hire
 
 By breakfast, Nutty had already drawn seven jetpack plans on napkins, one on a leaf, and one on Papa's tail by mistake.
 
@@ -10,24 +10,19 @@ Papa turned his tail around to look. "Why does it say EXTRA ZOOM next to my spin
 
 Mama took away the marker.
 
-Their first stop was the Nutville Recycling Center, where empty soda bottles glittered in the morning sun.
+A knock came from the skylight. Three little clouds hovered outside, each wearing a brass badge that said FOR HIRE.
 
-"We need bottles with strong walls," Mama said. "Good corks. Tight straps. No mystery liquids."
+"We ordered jetpacks," said Nutty.
 
-"And style," Papa said, holding up a purple bottle shaped like a trumpet.
+"We ARE jetpacks," said the smallest cloud. "Where do you think the sky keeps its spare zoom?"
 
-"Style is not a structural material."
+Papa held out a paw. The cloud curled around his shoulders like a scarf. It smelled faintly of toast.
 
-"It could be if people believed hard enough."
+"How much per trip?" Mama asked.
 
-By lunch, the workshop clearing looked as if a science fair had crashed into a picnic. Bottles were sorted by size. Corks sat in neat rows. Straps hung from branches. A chalkboard listed important engineering words:
+"One tickle before takeoff. Two if there’s pineapple."
 
-**PRESSURE**  
-**BALANCE**  
-**DIRECTION**  
-**DO NOT POINT AT FACE**
-
-Papa's jetpack used two orange soda bottles and a harness made from jump ropes. Mama's used three green bottles, carefully braced with popsicle sticks. Nutty's used five bottles in different colors because, according to Nutty, "rainbow power is probably a real thing."
+Nutty drew a big red button on each cloud with his finger. The buttons blinked awake. One sneezed.
 
 Then came helmets.
 
@@ -51,7 +46,7 @@ Mama sighed for a full five seconds, then put the fuzzy ear-flap hat over her bi
 
 "Customers will recognize you from the moon," Mama said.
 
-The fuel was simple: baking soda, vinegar, and confidence. The confidence did not fizz, but Nutty added plenty anyway.
+Nutty tickled his cloud. It fizzed with laughter.
 
 Their first test was supposed to be a tiny hop.
 
@@ -61,7 +56,7 @@ Their first test was supposed to be a tiny hop.
 
 "Pizza-adjacent," Nutty said.
 
-He pressed the red launch button made from a bottle cap.
+He pressed the red launch button.
 
 His jetpack burped.
 
@@ -81,7 +76,7 @@ Mama hurried over with a towel. "The good news had better not be that my son is 
 
 "The good news," Nutty said, beaming, "is that it works."
 
-Papa looked at the birdbath. Then at the smoking bottles. Then at Mrs. Owl, who was now rescuing a very confused garden snail.
+Papa looked at the birdbath. Then at the giggling clouds. Then at Mrs. Owl, who was now rescuing a very confused garden snail.
 
 "It works," he said carefully, "in the way a sneeze works."
 

@@ -14,7 +14,7 @@ He held the box with both paws, as if handing over a baby made of crust.
 
 Tony pointed at him. "No garden toppings."
 
-Nutty saluted with one paw and strapped the pizza carrier to his back. Mama checked the clips. Papa checked the corks. Nutty checked whether he looked heroic in a shop window.
+Nutty saluted with one paw and strapped the pizza carrier to his back. Mama checked the clips. Papa checked the clouds. Nutty checked whether he looked heroic in a shop window.
 
 He did, if heroic meant "squirrel saucepan."
 

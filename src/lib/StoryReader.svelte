@@ -106,12 +106,13 @@
 				<span
 					class="rounded-full border border-stone-200 px-3 py-1.5 text-sm font-medium text-stone-600 tabular-nums dark:border-stone-700 dark:text-stone-400"
 				>
-					{story.chapters.length} chapters
+					{story.chapters.length}
+					{story.chapters.length === 1 ? 'chapter' : 'chapters'}
 				</span>
 				<span
 					class="rounded-full border border-stone-200 px-3 py-1.5 text-sm font-medium text-stone-600 tabular-nums dark:border-stone-700 dark:text-stone-400"
 				>
-					~{Math.ceil(story.chapters.length * 3)} min read
+					~{story.minutes} min read
 				</span>
 				{#if story.audio?.available}
 					<span
@@ -200,7 +201,7 @@
 								<span
 									class="chapter-number ml-4 shrink-0 text-sm text-stone-400 tabular-nums dark:text-stone-600"
 								>
-									{chapter.number}
+									{chapter.minutes} min
 								</span>
 							</a>
 						</div>

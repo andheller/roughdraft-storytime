@@ -6,7 +6,7 @@ I was helping my mother hang laundry when Mrs. Patterson came running over with 
 
 "Have you SEEN this?" she gasped.
 
-It was a poem. A brand new poem about the midnight ride, spreading through all the colonies. I read it eagerly, expecting to see... well, something about what actually happened.
+Somebody in town had sent the printer a poem about the midnight ride. It was signed A FRIEND OF TRUTH. I should have been suspicious right then. I read it eagerly, expecting to see... well, something about what actually happened.
 
 Paul Revere's name was everywhere.
 
@@ -22,14 +22,9 @@ I was mentioned... not at all.
 
 ---
 
-**True Historical Fact**: For many years after the Revolution, Paul Revere wasn't particularly famous for his midnight ride. He was known as a silversmith and an engraver. Then, in 1861—almost 100 years later!—Henry Wadsworth Longfellow wrote a poem called "Paul Revere's Ride." The poem made Revere incredibly famous, but it got a LOT of details wrong:
+**A note from the author** — Mercy, Buttercup and this local poem are invented. Samuel Prescott really did reach Concord. More than eighty years later, in December 1860, Henry Wadsworth Longfellow’s “Paul Revere’s Ride” appeared in print. His poem leaves out both William Dawes and Samuel Prescott. How different would it sound if all three riders had a verse?
 
-- It barely mentioned William Dawes, who rode with Revere
-- It didn't mention Samuel Prescott at all, even though HE was the one who actually reached Concord
-- It said Revere saw the lantern signal from across the river, but actually Revere helped PLAN the signal before he left
-- The poem made it sound like Revere rode alone, when really it was a group effort
-
-History is weird like that. Sometimes the wrong people get the credit.
+[Read the National Park Service account of the poem](https://www.nps.gov/long/learn/historyculture/paul-reveres-ride.htm).
 
 ---
 
@@ -145,9 +140,7 @@ Even the ones who were just trying to return a pie dish.
 
 5. **Nobody knows who fired the first shot** at Lexington and Concord. It's called "the shot heard round the world," but its origin is still a mystery.
 
-6. **The poem that made Paul Revere famous** wasn't written until 1861—almost 100 years after the ride! And it got a lot of facts wrong.
-
----
+6. **Longfellow’s famous poem** first appeared in 1860. Its lone hero makes a great story, but many people carried the alarm.
 
 ## Try This at Home!
 

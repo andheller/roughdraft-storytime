@@ -3,7 +3,7 @@
 <div class="story-illustration-wrap">
   <img
     src="/story-art/silly-squirrels/the-silly-squirrels-pizza-jetpack-delivery/opening.png"
-    alt="Nutty, Mama, and Papa Nutwobble testing soda-bottle jetpacks beside a stack of pizza boxes in their oak-tree workshop."
+    alt="Nutty, Mama, and Papa Nutwobble testing jetpacks beside a stack of pizza boxes in their oak-tree workshop."
     class="story-illustration"
     loading="lazy"
   />

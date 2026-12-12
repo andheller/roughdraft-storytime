@@ -1,5 +1,17 @@
 import { promises as fs } from 'node:fs';
 import path from 'node:path';
+import { parseMarkdown } from '../src/lib/markdown.js';
+
+const minutes = (words) => Math.max(1, Math.ceil(words / 150));
+
+function countWords(markdown) {
+	const text = parseMarkdown(markdown)
+		.replace(/<[^>]*>/g, ' ')
+		.replace(/&(?:#39|apos|rsquo);/g, "'")
+		.replace(/&[#a-z0-9]+;/gi, ' ');
+	return text.match(/[\p{L}\p{N}]+(?:['’‑-][\p{L}\p{N}]+)*/gu)?.length ?? 0;
+}
+
 import { fileURLToPath } from 'node:url';
 
 const CONTENT_ROOT = path.resolve('src/content/books');
@@ -426,6 +438,8 @@ function deriveBookshelfData(story, position) {
 	const accentHash = hashString(story.title + 'accent');
 
 	return {
+		minutes: story.minutes,
+		ageRange: story.ageRange,
 		id: `${story.seriesId}--${story.storyId}`,
 		title: story.title,
 		author: story.author,
@@ -661,6 +675,12 @@ async function buildContentGraph() {
 		const description =
 			storyData.description || seriesStoryData?.description || seriesData?.description || '';
 		const chapters = await loadChapters(storyDirectory, storyData.chapters || []);
+		let words = 0;
+		for (const chapter of chapters) {
+			const count = countWords(chapter.markdown);
+			chapter.minutes = minutes(count);
+			words += count;
+		}
 		const assets = await loadAssets(storyDirectory);
 		const audio = audioManifestMap.get(`${seriesId}/${storyId}`) || null;
 
@@ -673,6 +693,7 @@ async function buildContentGraph() {
 			title,
 			author: storyData.author || 'Roughdraft Stories',
 			description,
+			minutes: minutes(words),
 			ageRange: storyData.ageRange || null,
 			genre: storyData.genre || null,
 			tags: storyData.tags || [],

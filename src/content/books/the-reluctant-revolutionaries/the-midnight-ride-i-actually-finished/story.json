@@ -1,10 +1,17 @@
 {
 	"title": "The Midnight Ride I Actually Finished",
 	"author": "Claude",
-	"description": "Everyone knows Paul Revere's famous ride. Nobody knows he got CAPTURED. When 11-year-old Mercy Prescott borrows a horse to return a pie dish, she accidentally becomes the girl who actually warned Concord. Features: British patrols, one very tired horse, a lot of screaming, and the shot heard round the world.",
+	"description": "Eleven-year-old Mercy has a pie dish to return and a horse with other plans. A fictional cousin tags along on Samuel Prescott’s very real ride to Concord.",
 	"ageRange": "7-10",
 	"genre": "Historical Fiction",
-	"tags": ["american revolution", "history", "humor", "paul revere", "lexington and concord", "midnight ride"],
+	"tags": [
+		"american revolution",
+		"history",
+		"humor",
+		"paul revere",
+		"lexington and concord",
+		"midnight ride"
+	],
 	"chapters": [
 		{
 			"id": 1,

@@ -8,7 +8,7 @@ Two weeks later, the Silly Squirrels had rules.
 
 **Rule Three:** Do not race weather vanes. They cheat.
 
-The rules helped. So did Mama's steering fins, Papa's better cork valves, and Nutty's invention of the Emergency Cheese Level, which was just a shelf, but a very important shelf.
+The rules helped. So did Mama's steering fins, Papa's cloud tickles, and Nutty's invention of the Emergency Cheese Level, which was just a shelf, but a very important shelf.
 
 They still crashed sometimes. Nutville did not mind. Crashing squirrels had become part of the delivery experience, like free entertainment with breadsticks.
 
@@ -22,7 +22,7 @@ Nutty dropped from the rafters, where he had been absolutely not spying for emer
 
 "Did someone say Pizza Emergency?"
 
-Mama appeared in the doorway with her helmet already buckled. Papa rolled in a cart of fueled jetpacks. The duck on his hat looked ready for destiny.
+Mama appeared in the doorway with her helmet already buckled. Papa rolled in a cart of sleepy clouds. The duck on his hat looked ready for destiny.
 
 "Operation Mozzarella," Papa said, "is a go."
 
@@ -32,7 +32,7 @@ Nutty delivered two cheese pizzas to the mayor's balcony while flying backward, 
 
 Mama swooped between kite strings, dropped a veggie pizza onto Mrs. Oakley's picnic blanket, and used one ear flap to salute.
 
-Papa cooled an overheated bottle with his water blaster, rescued a kite from a maple branch, and delivered "whatever is fastest," which turned out to be a small pizza with every topping Tony could reach in seven seconds.
+Papa cooled an flustered cloud with his water blaster, rescued a kite from a maple branch, and delivered "whatever is fastest," which turned out to be a small pizza with every topping Tony could reach in seven seconds.
 
 By sunset, every pizza had arrived hot. No mailboxes had been harmed. Only two customers had been lightly misted, and both said it was refreshing.
 

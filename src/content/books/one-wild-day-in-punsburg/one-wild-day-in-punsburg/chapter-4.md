@@ -52,7 +52,7 @@ A graphic appeared: a crude drawing of the pond with the tiny island in the midd
 
 New footage: the Punsburg Aquarium. Maurice the Mussel in his tank. The sign above him read **MAURICE THE MAGNIFICENT: The Mussel Who Remembers Everything.**
 
-"Maurice is 127 years old," Patty narrated. "He's the town's living history book. He remembers the exact water temperature on the day the aquarium opened. The name of every fish who ever lived in Tank 7. The time a kid dropped a corn dog into the shark pool."
+"Maurice is 177 years old," Patty narrated. "He's the town's living history book. He remembers the exact water temperature on the day the aquarium opened. The name of every fish who ever lived in Tank 7. The time a kid dropped a corn dog into the shark pool."
 
 "We asked Maurice what's special about today's date," Chuck said.
 
@@ -68,7 +68,7 @@ On screen, Maurice's shell clicked rapidly. Doris the aquarium guide translated,
 
 The cows looked at each other.
 
-"So here's what we're proposing, Punsburg," Patty said, turning to face the camera directly. "Come to the pond. Tonight. At sunset. Let's find out together what Maurice has been trying to remember for 127 years."
+"So here's what we're proposing, Punsburg," Patty said, turning to face the camera directly. "Come to the pond. Tonight. At sunset. Let's find out together what Maurice has been trying to remember for 177 years."
 
 "Bring blankets," Chuck added. "Bring snacks. Bring your neighbors."
 
